@@ -12,7 +12,7 @@ window.REPORT = {
 
   meta: {
     title: "GEW 2026 Basra — Experience & Impact Report",
-    version: "v3.2 · Executive edition",
+    version: "v3.3",
     reportingPeriod: "5 Nov – 1 Dec 2026",
     updated: "2026-12-05",
     interactive3d: true   // set false if the 3d/ folder is not deployed

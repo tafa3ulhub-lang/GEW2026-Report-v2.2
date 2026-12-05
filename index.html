@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GEW 2026 Basra — Executive Experience & Impact Report</title>
-<meta name="description" content="Two entrepreneurship programs designed and delivered by Tafa3ul Hub, powered by Tafa3ul Group, during Global Entrepreneurship Week 2026 in Basra.">
-<link rel="icon" type="image/png" href="assets/img/logos/gew.png">
+<title>GEW 2026 Basra — Experience & Impact Report</title>
+<meta name="description" content="How Tafa3ul Hub, powered by Tafa3ul Group, designed and delivered two Global Entrepreneurship Week 2026 programs in Basra: a three-day business simulation and a physical product challenge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&family=Readex+Pro:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/img/photos/sim-room-city.jpg" imagesrcset="assets/img/photos/sim-room-city-sm.jpg 720w, assets/img/photos/sim-room-city.jpg 1200w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/report.css">
+<link rel="preload" as="image" href="assets/img/photos/sim-room-city.jpg" fetchpriority="high">
+<link rel="icon" type="image/png" href="assets/img/logos/gew.png">
+<link rel="stylesheet" href="assets/css/report.css?v=3.3">
 <script>document.documentElement.classList.remove('no-js');</script>
 </head>
 <body>
@@ -18,185 +18,336 @@
 
 <header class="top" id="top">
   <div class="wrap top-in">
-    <a class="brand" href="#gew"><img decoding="async" src="assets/img/logos/gew.png" alt="Global Entrepreneurship Week" width="160" height="60"><span>GEW 2026 Basra · Experience &amp; Impact Report</span></a>
-    <nav class="secnav" aria-label="Report sections">
-      <a href="#gew" data-sec="gew"><span>01</span>GEW 2026</a>
-      <a href="#simulation" data-sec="simulation"><span>02</span><i class="full">The Simulation Game</i><i class="short">Simulation</i></a>
-      <a href="#fic" data-sec="fic"><span>03</span><i class="full">From Idea to Connection</i><i class="short">Idea to Connection</i></a>
-    </nav>
-    <button type="button" class="btn print no-print" id="printBtn" aria-label="Print or save as PDF"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg><span>PDF</span></button>
+    <a class="brand" href="#opening"><img decoding="async" src="assets/img/logos/gew.png" alt="Global Entrepreneurship Week"><span>GEW 2026 Basra · Experience &amp; Impact Report</span></a>
+    <div class="top-actions">
+      <button type="button" class="btn print no-print" id="printBtn" aria-label="Print or save as PDF"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg><span>PDF</span></button>
+      <button type="button" class="btn" id="menuBtn" aria-haspopup="dialog" aria-controls="menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Sections</span></button>
+    </div>
   </div>
+  <nav class="rail" aria-label="Report sections">
+    <ol id="railList"></ol>
+  </nav>
   <div class="progress" id="progress" aria-hidden="true"></div>
 </header>
 
+<dialog class="menu" id="menu" aria-label="Report sections">
+  <div class="menu-in">
+    <div style="display:flex;justify-content:space-between;align-items:center"><strong>Report sections</strong><button class="btn" type="button" data-close>Close</button></div>
+    <ol id="menuList"></ol>
+  </div>
+</dialog>
+
 <main id="main">
 
-<!-- =====================================================================
-     01 · GEW 2026
-     ===================================================================== -->
-<section class="ch sec" id="gew" data-title="GEW 2026" aria-labelledby="h-open">
-
-  <div class="hero nobreak">
-    <img class="hero-img" src="assets/img/photos/sim-room-city.jpg" srcset="assets/img/photos/sim-room-city-sm.jpg 720w, assets/img/photos/sim-room-city.jpg 1200w" sizes="100vw" width="1200" height="1500" fetchpriority="high" decoding="async" alt="Simulation Game participants at their team tables while a large screen shows the game's city of company headquarters.">
-    <div class="wrap hero-in">
-      <span class="tag"><img decoding="async" src="assets/img/logos/gew.png" alt="" width="70" height="26">Global Entrepreneurship Week 2026 · Basra</span>
-      <h1 id="h-open">One Week. Two Programs. <em>Entrepreneurship in Action.</em></h1>
-      <p class="sub">During Global Entrepreneurship Week 2026, Tafa3ul Hub designed and delivered two entrepreneurship programs in Basra. Students and graduates ran companies through a three-day business simulation. Professionals turned real local problems into physical product concepts and connected through a structured networking method.</p>
-      <div class="hero-meta"><span><b>19–22 November 2026</b></span><span>Basra, Iraq</span><span>By <b>Tafa3ul Hub</b>, powered by <b>Tafa3ul Group</b></span></div>
-      <div class="hero-kpis">
-        <div><b>256</b><span>Registration records across both programs</span></div>
-        <div><b>130</b><span>Places offered after selection</span></div>
-        <div><b>110</b><span>Attendance records across both programs</span></div>
-        <div><b>10</b><span>Simulated companies completed a full game year</span></div>
-        <div><b>6</b><span>Product concepts developed into interactive 3D models</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Overview -->
-  <div class="band wash">
-    <div class="wrap">
-      <div class="ch-head">
-        <div>
-          <span class="ch-no">01 · GEW 2026</span>
-          <h2>Two programs, one shared vision for entrepreneurship</h2>
-        </div>
-        <p class="lede">Global Entrepreneurship Week is a worldwide week of initiatives that help people start and grow businesses. In Basra, Tafa3ul Hub built its contribution around one premise: people learn entrepreneurship best by practising it, inside a structure designed to make that possible.</p>
-      </div>
-
-      <ol class="pillars">
-        <li><span>01</span><h3>Experiential learning</h3><p>Participants made decisions and lived with their results, instead of listening to lectures.</p></li>
-        <li><span>02</span><h3>Entrepreneurial confidence</h3><p>A safe setting for a first attempt at founding, pitching, designing and presenting.</p></li>
-        <li><span>03</span><h3>Purposeful connections</h3><p>Participants met facilitators, investors, partners and each other with a clear reason to talk.</p></li>
-      </ol>
-
-      <div class="brandblock">
-        <div class="bb-logos">
-          <img loading="lazy" decoding="async" src="assets/img/logos/tafa3ul-hub.png" alt="Tafa3ul Hub logo" class="bb-hub">
-          <span class="bb-pw">Powered by</span>
-          <img loading="lazy" decoding="async" src="assets/img/logos/tafa3ul-group.png" alt="Tafa3ul Group logo" class="bb-group" width="720" height="83">
-        </div>
-        <div>
-          <h3>Tafa3ul Hub — Powered by Tafa3ul Group</h3>
-          <p class="muted">Tafa3ul Hub designed, organized and delivered both programs. The Hub is powered by Tafa3ul Group, which also partnered with the Hub on the design and development of the Simulation Game.</p>
-        </div>
-      </div>
-
-      <div class="programs">
-        <article class="program p-sim">
-          <a class="pg-img" href="#simulation" tabindex="-1" aria-hidden="true"><img src="assets/img/photos/sim-pitch-wall.jpg" srcset="assets/img/photos/sim-pitch-wall-sm.jpg 720w, assets/img/photos/sim-pitch-wall.jpg 1200w" sizes="(max-width: 820px) 92vw, 600px" width="1200" height="1500" loading="lazy" decoding="async" alt=""></a>
-          <div class="pg-body">
-            <span class="badge">Program 1 · 19–21 November · Three days</span>
-            <h3>The Simulation Game</h3>
-            <p class="muted">A three-day business simulation set in a fictional version of Basra. Each participant played a persona, teams built companies, pitched to an investment committee and ran their businesses through a 12-month game year.</p>
-            <ul class="list small">
-              <li><span>Audience</span><span>Students, recent graduates and experiential learners</span></li>
-              <li><span>Registered · offered · attended</span><span><b>120 · 70 · 60</b></span></li>
-              <li><span>Structure</span><span>10 teams · 9 facilitators · 5 investors</span></li>
-            </ul>
-            <a href="#simulation" class="btn">Explore the Simulation Game →</a>
-          </div>
-        </article>
-        <article class="program p-fic">
-          <a class="pg-img" href="#fic" tabindex="-1" aria-hidden="true"><img src="assets/img/new/fic-pitch-zeer.jpg" srcset="assets/img/new/fic-pitch-zeer-sm.jpg 760w, assets/img/new/fic-pitch-zeer.jpg 1400w" sizes="(max-width: 820px) 92vw, 600px" width="1400" height="1750" loading="lazy" decoding="async" alt=""></a>
-          <div class="pg-body">
-            <span class="badge">Program 2 · 22 November · 4:00–8:00 PM</span>
-            <h3>From Idea to Connection</h3>
-            <p class="muted">A physical product challenge for working professionals. Six teams each designed a solution to a real Basra problem, saw their concepts developed into AI-assisted 3D models, presented them, and then connected through a structured networking method.</p>
-            <ul class="list small">
-              <li><span>Audience</span><span>Professionals, small-business owners and entrepreneurs</span></li>
-              <li><span>Registered · offered · attended</span><span><b>136 · 60 · 50</b></span></li>
-              <li><span>Structure</span><span>6 teams · 6 challenges · structured networking</span></li>
-            </ul>
-            <a href="#fic" class="btn">Explore From Idea to Connection →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </div>
-
-  <!-- Impact -->
-  <div class="band">
-    <div class="wrap">
-      <div class="ch-head">
-        <div>
-          <span class="ch-no">Impact</span>
-          <h2>Beyond participation: building entrepreneurial capability</h2>
-        </div>
-        <p class="lede">The two programs ran on different dates, in different venues and for different audiences. What they shared was a design that moved people from ideas to action: deciding, building, presenting and connecting.</p>
-      </div>
-
-      <div class="impact">
-        <div class="im-photos">
-          <figure class="im-a"><img class="zoomable" src="assets/img/photos/sim-structure-flag.jpg" srcset="assets/img/photos/sim-structure-flag-sm.jpg 720w, assets/img/photos/sim-structure-flag.jpg 1200w" sizes="(max-width: 820px) 60vw, 380px" width="1200" height="1500" loading="lazy" decoding="async" alt="A Simulation Game team builds a skewer-and-marshmallow structure at their table while a facilitator watches."></figure>
-          <figure class="im-b"><img class="zoomable" src="assets/img/photos/fic-intro-wall.jpg" srcset="assets/img/photos/fic-intro-wall-sm.jpg 720w, assets/img/photos/fic-intro-wall.jpg 1200w" sizes="(max-width: 820px) 50vw, 300px" width="1200" height="1500" loading="lazy" decoding="async" alt="A participant addresses the room in front of the From Idea to Connection event wall."></figure>
-        </div>
-        <ol class="themes">
-          <li><h3>Experiential entrepreneurship</h3><p>No lectures. Simulation teams founded companies, set salaries, pitched for investment and answered twelve months of market news. For 17 of 21 respondents, it was their first program of this kind.</p></li>
-          <li><h3>Ideas turned into action</h3><p>All 10 simulated companies completed a full game year, and every product team took a problem from a sealed envelope to a presented concept in one evening.</p></li>
-          <li><h3>Confidence in business decisions</h3><p>Every month, each company role had to respond to market news, and the results showed on the dashboard. Teams saw where their own reasoning led.</p></li>
-          <li><h3>Emerging talent, meeting experts</h3><p>Nine facilitators stayed with the simulation teams for three days, and a five-member investment committee heard and questioned every pitch.</p></li>
-          <li><h3>Tangible product concepts</h3><p>Six participant sketches and designs became AI-assisted 3D concept models. 5 of 6 product-challenge respondents said seeing the model helped them picture their product.</p></li>
-          <li><h3>Purposeful professional connections</h3><p>A structured networking method asked every professional what they need and what they can offer. All 6 respondents gained an exchange of experience and knowledge, and 4 met someone they could work with.</p></li>
-        </ol>
-      </div>
-
-      <div class="kpis im-kpis">
-        <div class="kpi"><b>85<small>%</small></b><span>Of accepted participants attended</span></div>
-        <div class="kpi"><b>4.4<small>/5</small></b><span>Overall experience, Simulation Game participant feedback</span></div>
-        <div class="kpi"><b>5<small>of 6</small></b><span>Said the AI-assisted 3D model helped them picture their product</span></div>
-        <div class="kpi"><b>6<small>of 6</small></b><span>Gained an exchange of experience and knowledge at From Idea to Connection</span></div>
-      </div>
-      <p class="small muted" style="margin-top:14px">These are immediate results and participant-reported outcomes. Longer-term effects, such as continued collaborations, haven't been measured yet.</p>
-    </div>
-  </div>
-
-  <!-- Digital visibility -->
-  <div class="band alt">
-    <div class="wrap">
-      <div class="ch-head">
-        <div>
-          <span class="ch-no">Digital visibility</span>
-          <h2>More than a million views of GEW 2026 content</h2>
-        </div>
-        <p class="lede">Tafa3ul Hub published 108 pieces of GEW 2026 content across its social media channels. Participants extended that reach on their own accounts, before, during and after the programs.</p>
-      </div>
-      <div class="mkpis" id="mediaKpis"></div>
-      <p class="small muted" style="margin-top:14px" id="mediaNote"></p>
-
-      <div class="sub-h">
-        <div class="ch-head" style="margin-bottom:24px">
-          <h3>Participants shared the story</h3>
-          <p class="muted">Simulation personas arrived as ready-made, shareable cards, and many participants posted theirs the night before Day 1. Reflections, team brands and certificates followed. Personal names, handles, profile photos and faces are blurred, and every persona shown is fictional.</p>
-        </div>
-        <div id="ugcGallery"></div>
-      </div>
-
-      <div class="sub-h" id="moreVideos"></div>
-    </div>
-  </div>
-
-  <!-- Partners -->
-  <div class="band">
-    <div class="wrap">
-      <div class="ch-head">
-        <div>
-          <span class="ch-no">Partners and sponsors</span>
-          <h2>The partners who made it possible</h2>
-        </div>
-        <p class="lede">GEW 2026 in Basra was delivered with official partners, a technology partner and private-sector sponsors, whose brands appeared across the venues, printed materials and event walls.</p>
-      </div>
-      <div id="tiers"></div>
+<!-- ================= 01 OPENING ================= -->
+<section data-group="gew" class="hero ch nobreak" id="opening" data-title="Opening" aria-labelledby="h-open">
+  <img decoding="async" fetchpriority="high" class="hero-img" src="assets/img/photos/sim-room-city.jpg" alt="Simulation Game participants at their team tables; a large screen shows the game's isometric city of company headquarters.">
+  <div class="wrap hero-in">
+    <span class="tag"><img decoding="async" src="assets/img/logos/gew.png" alt="">Global Entrepreneurship Week 2026 · Basra</span>
+    <h1 id="h-open">One Week. Two Programs. <em>Entrepreneurship in Action.</em></h1>
+    <p class="sub">In the final week of GEW 2026, Tafa3ul Hub designed and delivered two entrepreneurship programs for two audiences. The first was a three-day business simulation set in a fictional version of Basra. The second was an evening in which professionals turned real local problems into physical product concepts.</p>
+    <div class="hero-meta"><span><b>19–22 November 2026</b></span><span>Basra, Iraq</span><span>Organized by <b>Tafa3ul Hub</b>, powered by <b>Tafa3ul Group</b></span><span>Part of Global Entrepreneurship Week, 16–22 Nov</span></div>
+    <div class="hero-kpis">
+      <div><b>256</b><span>Registration records across both programs</span></div>
+      <div><b>130</b><span>Places offered after selection</span></div>
+      <div><b>110</b><span>Attendance records across both programs</span></div>
+      <div><b>10</b><span>Simulated companies completed a full game year</span></div>
+      <div><b>6</b><span>Product concepts turned into interactive 3D models</span></div>
     </div>
   </div>
 </section>
 
-<!-- =====================================================================
-     02 · THE SIMULATION GAME
-     ===================================================================== -->
-<section class="ch sec sim" id="simulation" data-title="The Simulation Game" aria-labelledby="h-sim">
+<!-- ================= 02 AT A GLANCE ================= -->
+<section data-group="gew" class="ch band wash" id="glance" data-title="At a glance" aria-labelledby="h-glance">
+  <div class="wrap">
+    <div class="ch-head">
+      <div>
+        <span class="ch-no">01 · GEW 2026 · At a glance</span>
+        <h2 id="h-glance">Two programs, one shared vision for entrepreneurship</h2>
+      </div>
+      <p class="lede">Each program served a different audience with a different method. Both were built around the same idea: people learn entrepreneurship best by doing it, inside a structure designed to make that possible.</p>
+    </div>
+
+    <div class="g2">
+      <article class="card" style="border-top:4px solid #0b2826">
+        <span class="badge">Program 1 · 19–21 Nov · 3 days</span>
+        <h3 style="margin-top:14px">The Simulation Game</h3>
+        <p class="muted">A three-day simulation in a fictional Basra. Each participant played a fictional persona. Teams built companies, pitched to an investment committee, and ran their businesses through a 12-month game year driven by market news.</p>
+        <ul class="list small">
+          <li><span>Audience</span><span>Students, fresh graduates, experiential learners</span></li>
+          <li><span>Registered / offered / attended</span><span><b>120 / 70 / 60</b></span></li>
+          <li><span>Structure</span><span>10 teams · 9 facilitators · 5 investors</span></li>
+        </ul>
+        <a href="#simulation" class="btn" style="margin-top:16px">Explore the Simulation Game →</a>
+      </article>
+      <article class="card" style="border-top:4px solid #0d1c4b">
+        <span class="badge">Program 2 · 22 Nov · 4:00–8:00 PM</span>
+        <h3 style="margin-top:14px">From Idea to Connection</h3>
+        <p class="muted">A Physical Product Challenge for working professionals. Six teams each received a sealed, real Basra problem. They sketched their solutions by hand or digitally, received AI-assisted 3D models of their concepts and presented them to the room. Then everyone took part in a structured networking session: who I am, what I need, what I can offer.</p>
+        <ul class="list small">
+          <li><span>Audience</span><span>Professionals, small-business owners, entrepreneurs</span></li>
+          <li><span>Registered / offered / attended</span><span><b>136 / 60 / 50</b></span></li>
+          <li><span>Structure</span><span>6 teams · 6 challenges · structured networking</span></li>
+        </ul>
+        <a href="#fic" class="btn" style="margin-top:16px">Explore From Idea to Connection →</a>
+      </article>
+    </div>
+
+    <div class="sub-h">
+      <h3>What came out of it</h3>
+      <div class="kpis">
+        <div class="kpi"><b>85<small>%</small></b><span>Of accepted participants attended</span></div>
+        <div class="kpi"><b>4.38<small>/5</small></b><span>Overall experience, Simulation Game participant feedback</span><i>21 respondents</i></div>
+        <div class="kpi"><b>5<small>of 6</small></b><span>Product-challenge respondents said the AI-assisted 3D model helped them picture the product</span></div>
+        <div class="kpi"><b>1.16<small>M</small></b><span>Social media views of GEW 2026 content</span><i>Platform-reported views</i></div>
+      </div>
+    </div>
+
+    <div class="sub-h lockup-row">
+      <div class="lockup" aria-label="Tafa3ul Hub, powered by Tafa3ul Group">
+        <img loading="lazy" decoding="async" class="lk-hub" src="assets/img/logos/tafa3ul-hub.png" alt="Tafa3ul Hub" width="449" height="103">
+        <span class="lk-div" aria-hidden="true"></span>
+        <span class="lk-pw">Powered by</span>
+        <img loading="lazy" decoding="async" class="lk-group" src="assets/img/logos/tafa3ul-group.png" alt="Tafa3ul Group" width="720" height="83">
+      </div>
+      <p class="muted">Tafa3ul Hub designed, organized and delivered both programs. The Hub is powered by Tafa3ul Group, which also partnered with the Hub on the design and development of the Simulation Game.</p>
+    </div>
+
+    <div class="sub-h">
+      <h3>Partners and sponsors</h3>
+      <div class="logos" id="glanceLogos"></div>
+      <p class="small muted" style="margin-top:12px">Full roles are listed under <a href="#partners">Partners and sponsors</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 VISION ================= -->
+<section data-group="gew" class="ch band" id="vision" data-title="Vision" aria-labelledby="h-vision">
+  <div class="wrap">
+    <div class="ch-head">
+      <div>
+        <span class="ch-no">01 · GEW 2026 · The vision behind the programs</span>
+        <h2 id="h-vision">Learning by deciding, not by listening</h2>
+      </div>
+      <p class="lede">Neither program was built around lectures. The design documents start from one premise: participants arrive with a starting point and leave with something they made, chose or defended themselves.</p>
+    </div>
+    <div class="spread">
+      <figure><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-structure-flag.jpg" alt="A Simulation Game team builds a marshmallow-and-skewer structure while a facilitator watches; a Flag roll-up banner and the Day 3 programme board stand behind them." style="object-position:50% 40%"></div><figcaption>Simulation Game, Day 1. A team works on the structure-building activity, which the Day 1 guide set up with no winner, points or scores.</figcaption></figure>
+      <div>
+        <h3>Two audiences, two doors in</h3>
+        <p><strong>Students and recent graduates</strong> often lack a safe place to try running a business. The Simulation Game gave them one. They had a fictional identity, a fictional city and a full business year compressed into three days, with consequences they could see on a dashboard.</p>
+        <p><strong>Working professionals and business owners</strong> already have experience. What they often lack is a reason to meet one another and to think about problems away from screens. The Physical Product Challenge gave them real local problems, a hand-drawn method and a networking part.</p>
+        <div class="note"><b>Design principles taken from the organizer's documents:</b> the persona opens thinking but doesn't impose a solution, job or team. Review gates record that a review happened and don't judge the idea. "Not the prettiest design — the one that truly solves the problem."</div>
+      </div>
+    </div>
+    <div class="g3 sub-h deep">
+      <div class="card"><h4>Experiential learning</h4><p class="small muted">Participants make decisions and see the results. In the simulation, every month's market news changed revenue and cost, and each team had to respond.</p></div>
+      <div class="card"><h4>Entrepreneurial confidence</h4><p class="small muted">17 of 21 Simulation respondents said this was their first program of this kind. The simulation was a low-risk first attempt at founding, pitching and operating a company.</p></div>
+      <div class="card"><h4>Ecosystem connections</h4><p class="small muted">Both programs brought participants into contact with facilitators, investors, partners and each other. The second program added a networking part built into the evening itself.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 BEHIND ================= -->
+<section data-group="gew" class="ch band alt" id="behind" data-title="Program planning" aria-labelledby="h-behind">
+  <div class="wrap">
+    <div class="ch-head">
+      <div>
+        <span class="ch-no">01 · GEW 2026 · Program planning and experience design</span>
+        <h2 id="h-behind">The work participants never saw</h2>
+      </div>
+      <p class="lede">Before anyone arrived, the team wrote a persona system, a game economy, a staff structure and six product challenges. This chapter shows that work, drawn from the planning documents themselves.</p>
+    </div>
+
+    <ol class="tl" aria-label="Program timeline">
+      <li><time>5 Nov 2026</time><b>Registration opens</b><p>Official GEW publishing begins, opening registration for both programs.</p></li>
+      <li><time>Before the programs</time><b>Selection</b><p>256 registration records were reviewed and 130 places offered.</p></li>
+      <li><time>18 Nov</time><b>Personas and roles documented</b><p>Persona logic audit, persona files and a 31-role staff map, all dated the day before launch.</p></li>
+      <li class="key"><time>19–21 Nov</time><b>Simulation Game</b><p>Three levels: build, run, and grow and compete.</p></li>
+      <li class="key"><time>22 Nov</time><b>From Idea to Connection</b><p>Physical Product Challenge, 4:00–8:00 PM, at Al Tazaj Bakery.</p></li>
+      <li><time>28 Nov – 1 Dec</time><b>Evaluation</b><p>Post-program feedback forms collected 27 responses across both programs.</p></li>
+    </ol>
+
+    <div class="sub-h">
+      <h3>Six workstreams behind the programs</h3>
+      <div class="g3">
+        <div class="card"><h4>Persona system</h4><p class="small muted">Fictional people drawn from 7 sectors. Each persona had one primary field, a stated "bridge" to any secondary field, and skills traced to its experience. Personas were checked for consistency before release.</p></div>
+        <div class="card"><h4>Game economy</h4><p class="small muted">A 12-month year with one news event per month. Each company chose one of 4 quarterly strategies and each of 5 company roles answered every news item. A bank-and-engine team turned those choices into revenue and cost effects.</p></div>
+        <div class="card"><h4>Digital platform</h4><p class="small muted">The game was designed with Tafa3ul Group and ran on a dashboard and city map built with tech partner DUDES Studio. The map showed every company's headquarters, and teams tracked their balances on the dashboard.</p></div>
+        <div class="card"><h4>Onboarding journey</h4><p class="small muted">After acceptance, participants chose one of two preparation paths, "develop an idea" or "explore and join". Both paths ended in a persona share and a handover before Day 1.</p></div>
+        <div class="card"><h4>Staffing and escalation</h4><p class="small muted">31 roles were mapped, from reception and screen operation to bank and engine. Each issue type had its own escalation route: content, bank, tech, investment, experience lead and lead facilitator.</p></div>
+        <div class="card"><h4>Six product challenges</h4><p class="small muted">Six real Basra problems were each written with a named user, a "how might we" question, design constraints, an estimated cost cap in IQD and an extra required output.</p></div>
+      </div>
+    </div>
+
+    <div class="sub-h">
+      <h3>From the design files</h3>
+      <div class="scroller">
+        <div class="sc-ctl"><button type="button" data-dir="-1" aria-label="Previous">←</button><button type="button" data-dir="1" aria-label="Next">→</button></div>
+        <div class="track" tabindex="0" aria-label="Design documents">
+          <figure style="width:min(320px,78vw)"><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/agenda-cover.jpg" alt="Cover of the Simulation Game detailed agenda, showing Levels 01 to 03."></div><figcaption>Simulation Game agenda (print edition), Levels 01–03.</figcaption></figure>
+          <figure style="width:min(320px,78vw)"><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/agenda-glance.jpg" alt="Schedule-at-a-glance page of the Simulation Game agenda."></div><figcaption>Schedule at a glance, as designed for the three days.</figcaption></figure>
+          <figure style="width:min(320px,78vw)"><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/guide-onboarding-map.jpg" alt="Process diagram of the digital onboarding: acceptance, path choice, two preparation paths, publishing, follow-up and Day 1 reception."></div><figcaption>Onboarding process map from the Tafa3ul team guide.</figcaption></figure>
+          <figure style="width:min(320px,78vw)"><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/profile-p1.jpg" alt="First page of a fictional persona file written in Iraqi Arabic."></div><figcaption>A persona file (sample), written in Iraqi Arabic.</figcaption></figure>
+          <figure style="width:min(420px,84vw)"><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/deck-plan.jpg" alt="Event deck slide showing the evening plan from 4:00 to 8:00 PM."></div><figcaption>Physical Product Challenge: the evening plan.</figcaption></figure>
+          <figure style="width:min(420px,84vw)"><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/deck-challenges.jpg" alt="Event deck slide listing the six sealed challenges."></div><figcaption>The six sealed challenges.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 NUMBERS ================= -->
+<section data-group="gew" class="ch band" id="numbers" data-title="Impact" aria-labelledby="h-num">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">01 · GEW 2026 · Impact</span><h2 id="h-num">Beyond participation: building entrepreneurial capability</h2></div>
+      <p class="lede">The two programs ran on different dates, in different venues and for different audiences. What they shared was a design that moved people from ideas to action: deciding, building, presenting and connecting.</p>
+    </div>
+    <ol class="themes">
+      <li><h3>Experiential entrepreneurship</h3><p>No lectures. Simulation teams founded companies, set salaries, pitched for investment and answered twelve months of market news. For 17 of 21 respondents, it was their first program of this kind.</p></li>
+      <li><h3>Ideas turned into action</h3><p>All 10 simulated companies completed a full game year, and every product team took a problem from a sealed envelope to a presented concept in one evening.</p></li>
+      <li><h3>Confidence in business decisions</h3><p>Every month, each company role had to respond to market news, and the results showed on the dashboard. Teams saw where their own reasoning led.</p></li>
+      <li><h3>Emerging talent, meeting experts</h3><p>Nine facilitators stayed with the simulation teams for three days, and a five-member investment committee heard and questioned every pitch.</p></li>
+      <li><h3>Tangible product concepts</h3><p>Six participant sketches and designs became AI-assisted 3D concept models. 5 of 6 product-challenge respondents said seeing the model helped them picture their product.</p></li>
+      <li><h3>Purposeful professional connections</h3><p>A structured networking method asked every professional what they need and what they can offer. All 6 respondents gained an exchange of experience and knowledge, and 4 met someone they could work with.</p></li>
+    </ol>
+    <p class="small muted" style="margin-top:18px">These are immediate results and participant-reported outcomes. Longer-term effects, such as continued collaborations, haven't been measured yet.</p>
+
+    <div class="g2 sub-h" style="align-items:start">
+      <div>
+        <h3>Participation: registered, offered, attended</h3>
+        <div id="compare" class="bars" style="margin-top:14px"></div>
+        
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Metric</th><th style="text-align:right">Simulation</th><th style="text-align:right">Idea to Connection</th><th style="text-align:right">Combined records</th></tr></thead>
+          <tbody id="numTable"></tbody>
+        </table>
+        <p class="small muted" style="margin-top:12px">Combined figures are record counts. Someone who applied to both programs appears twice. Unique individuals haven't been calculated.</p>
+      </div>
+    </div>
+    <div class="g4 sub-h deep">
+      <div class="kpi"><b>10 · 9 · 5</b><span>Simulation teams, facilitators and investors</span></div>
+      <div class="kpi"><b>6</b><span>Product-challenge teams of 6–7 seats</span></div>
+      <div class="kpi"><b>35<small>%</small></b><span>Simulation feedback response rate (21 of 60 attendees)</span></div>
+      <div class="kpi"><b>12<small>%</small></b><span>Idea to Connection response rate (6 of 50 attendees)</span></div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- ================= 11 IMPACT ================= -->
+<section data-group="gew" class="ch band alt" id="impact" data-title="Value created" aria-labelledby="h-impact">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">01 · GEW 2026 · Value created</span><h2 id="h-impact">From activity to evidence</h2></div>
+      <p class="lede">The report separates what happened from what it produced, what participants reported, and what it might lead to. Only the first four levels are claimed. The fifth is a hypothesis for future tracking.</p>
+    </div>
+    <div class="ladder">
+      <div><span class="lh">Activities</span><b>What we delivered</b><ul><li>A 3-day simulation</li><li>A 4-hour product challenge</li><li>Digital onboarding with personas</li><li>Investor pitches and team presentations</li><li>Facilitated teamwork and networking</li></ul></div>
+      <div><span class="lh">Outputs</span><b>What was produced</b><ul><li>10 companies through 12 game months</li><li>7 season awards</li><li>6 problem cards and concept sheets</li><li>6 interactive 3D concept models</li><li>108 pieces of GEW 2026 content</li><li>Simulation pitches to 5 investors</li><li>6 product presentations</li></ul></div>
+      <div><span class="lh">Immediate outcomes</span><b>What we observed</b><ul><li>110 attendances</li><li>Teams formed and companies registered</li><li>Registered in-game partnerships between companies</li><li>New contacts made at From Idea to Connection</li><li>Persona cards shared by participants on their own accounts</li><li>1.16M social media views</li></ul></div>
+      <div><span class="lh">Participant-reported</span><b>What people told us</b><ul><li>Overall 4.38/5 (Simulation, 21)</li><li>Help developing an idea: 17 of 21 rated it 4–5</li><li>AI-assisted 3D model aided understanding: 5 of 6</li><li>Met potential collaborators: 4 of 6</li></ul></div>
+      <div class="potential"><span class="lh">Potential, not yet measured</span><b>What it could lead to</b><ul><li>Continued collaborations</li><li>Entrepreneurial intent among first-timers</li><li>Repeat participation in later editions</li><li>Requires follow-up surveys at 3–6 months</li></ul></div>
+    </div>
+    <div class="g3 sub-h deep">
+      <div class="card"><h4>Participant value</h4><p class="small muted">Hands-on practice with founding, pitching and operating. Work across disciplines: one respondent worked "in a field outside my specialty" and learned something new. A first attempt for 17 of 21 Simulation respondents.</p></div>
+      <div class="card"><h4>Experience-design value</h4><p class="small muted">Shareable personas, an engine with explicit rules, facilitation gates that recorded reviews without judging ideas, and a sketch-to-AI-assisted-3D pipeline that gave every team's concept the same treatment.</p></div>
+      <div class="card"><h4>Ecosystem value</h4><p class="small muted">Students met investors, and professionals met each other. Two partners and a group of private-sector sponsors were associated with experiential entrepreneurship in Basra.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 MEDIA ================= -->
+<section data-group="gew" class="ch band" id="media" data-title="Media and digital visibility" aria-labelledby="h-media">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">01 · GEW 2026 · Media performance and digital visibility</span><h2 id="h-media">More than a million social media views</h2></div>
+      <p class="lede">Tafa3ul Hub published 108 pieces of GEW 2026 content across its social media channels, drawing more than a million views and thousands of interactions.</p>
+    </div>
+    <div class="note" id="mediaStatus"></div>
+    <div class="mkpis" id="mediaKpis" style="margin-top:24px"></div>
+    <div id="mediaVideos"></div>
+    <div id="mediaPhases"></div>
+    <div id="topContent"></div>
+    <details class="more deep">
+      <summary>Metric definitions and reporting rules</summary>
+      <ul class="muted small" style="max-width:80ch">
+        <li><b>Social media views</b> are the platform-reported views of GEW 2026 content across Tafa3ul Hub's channels, added together. One person can produce many views, so views are not a count of people or a measure of unique reach.</li>
+        <li><b>Content interactions</b> are likes, comments, shares and saves, where channels reported them separately.</li>
+        <li><b>Content pieces</b> counts posts and videos published on each channel. A video posted on two channels counts once on each.</li>
+        <li><b>Reach and impressions</b> were not part of the supplied summary. They aren't estimated, and no engagement rate is calculated.</li>
+        <li>The summary doesn't split paid from organic results, or results by phase. No advertising-equivalency value or ROI is calculated.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- ================= 10 UGC ================= -->
+<section data-group="gew" class="ch band alt" id="ugc" data-title="Participant posts" aria-labelledby="h-ugc">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">01 · GEW 2026 · Beyond the programs</span><h2 id="h-ugc">Participants as part of the story</h2></div>
+      <p class="lede">The Simulation Game made sharing part of the game. Personas arrived as ready-made, shareable cards, and the onboarding asked every participant to announce their entry into the simulation. Visibility began days before the doors opened and continued after the awards.</p>
+    </div>
+    <div class="ugc-flow">
+      <div><span class="when">Before · onboarding</span><h4>Anticipation</h4><p>Participants received their persona card, a fictional identity with a sector, skills and goals. Many posted it as an Instagram story or post the night before Day 1, announcing that they had joined the simulation.</p></div>
+      <div><span class="when">During · 19–22 Nov</span><h4>Participation</h4><p>Teams shared their tables, pitches, structures and city moments in their own words. This added a layer of visibility beyond the organizer's official coverage.</p></div>
+      <div><span class="when">After · recognition</span><h4>Advocacy</h4><p>Reflections, team achievements and award results extended the conversation past the closing ceremony.</p></div>
+    </div>
+
+    <div class="spread sub-h">
+      <div>
+        <h3>Sharing was designed in, not hoped for</h3>
+        <ul class="muted">
+          <li><b>Formats built for social media:</b> a vertical story card in English and Arabic, a square post, a "new player has landed" card and a city trade license.</li>
+          <li><b>Honest by design:</b> participants posted only permitted persona details and stated that the persona is fictional, created for a simulation. A full CV and private persona information were never shown publicly.</li>
+          <li><b>Tracked per platform:</b> a coordinator recorded each platform's status separately as posted and verified, not posted, or pending.</li>
+          <li><b>Encouraged and rewarded:</b> the organizer describes sharing as optional, with an in-game reward for those who posted.</li>
+        </ul>
+      </div>
+      <div class="cards-row">
+        <figure><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-story-ar.jpg" alt="Arabic persona story card designed for Instagram stories."></div></figure>
+        <figure><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-new-player.jpg" alt="New-player announcement card."></div></figure>
+      </div>
+    </div>
+
+    <div class="sub-h">
+      <h3>Participant posts: before, during and after</h3>
+      <p class="muted">Real posts by participants, reshared by Tafa3ul Hub. Personal names, handles, profile photos and faces are blurred, and every persona shown is fictional.</p>
+      <div class="slots" id="ugcSlots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 12 PARTNERS ================= -->
+<section data-group="gew" class="ch band" id="partners" data-title="Partners and sponsors" aria-labelledby="h-partners">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">01 · GEW 2026 · Partners and sponsors</span><h2 id="h-partners">Partners who made it possible</h2></div>
+      <p class="lede">Every organization below appeared where participants actually looked: on the event walls, roll-up banners, table flags, slides and printed materials.</p>
+    </div>
+    <div id="tiers"></div>
+
+    <details class="more deep">
+      <summary>Value framework: what each partner received</summary>
+      <p class="muted small">Value is credited only where it's evidenced. Brand visibility on the event walls, slides and banners is documented. Contributions such as venue, hospitality, platform or prizes are recorded where materials state them.</p>
+      <ul class="muted small">
+        <li><b>Brand visibility:</b> all partners and sponsors, on the event walls and, in the deck, on every title and transition slide of the product challenge.</li>
+        <li><b>Participant touchpoints:</b> Asiacell table flags at team tables; Flag and Digital Zone roll-ups beside working teams; DUDES Studio's platform used by every Simulation team.</li>
+        <li><b>Association with experiential entrepreneurship:</b> placement inside GEW 2026, a global week, alongside the initiative's two partners.</li>
+        <li><b>Organic amplification:</b> event walls appear in photos and pitches, and participants shared their persona cards, which carry the GEW 2026 identity, on their own accounts. GEW 2026 content drew 1.16M social media views. Sponsor-specific exposure wasn't measured separately, and no media value is claimed.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- ================= 05 SIMULATION ================= -->
+<section data-group="simulation" class="ch sim" id="simulation" data-title="Simulation Game" aria-labelledby="h-sim">
   <div class="sim-open">
-    <img class="bg" src="assets/img/new/sim-teamd-build.jpg" srcset="assets/img/new/sim-teamd-build-sm.jpg 760w, assets/img/new/sim-teamd-build.jpg 1400w" sizes="100vw" width="1400" height="1750" loading="lazy" decoding="async" alt="Team D builds a structure at their table in front of the game's city map on a large screen.">
+    <img decoding="async" loading="lazy" class="bg" src="assets/img/photos/sim-teamd-structure.jpg" alt="Team D members build a structure at their table in front of the game's city map on a large screen.">
     <div class="wrap">
       <span class="ch-no">02 · Program 1 · 19–21 November 2026</span>
       <h2 id="h-sim">The Simulation Game</h2>
@@ -206,67 +357,68 @@
 
   <div class="band" style="padding-top:clamp(20px,3vw,40px)">
     <div class="wrap">
-
-      <!-- Concept -->
+      <!-- 5.1 + 5.2 -->
       <div class="spread">
         <div>
-          <span class="eyebrow">Program concept and objectives</span>
           <h3>A workshop you play rather than attend</h3>
           <p>The Simulation Game replaced lectures with consequences. Participants entered "GEW 26 City", a fictional city inspired by Basra. Each held a persona with a background, skills and a CV. Together they formed companies, pitched for investment and ran their businesses month by month, as market news reshaped revenue and cost.</p>
-          <p class="muted">The aim was to give students and recent graduates a safe place for a first attempt at running a business, with consequences they could see on a dashboard.</p>
-          <div class="note">The game was designed and developed by <b>Tafa3ul Hub</b> in partnership with <b>Tafa3ul Group</b>. Tech partner <b>DUDES Studio</b> built its digital platform.</div>
+          <p class="muted">One participant put it this way: no speaker lectures, just a ready CV, real projects, and new challenges every month of the year.</p>
+          <p class="note" style="margin-top:4px">The game was designed and developed by <b>Tafa3ul Hub</b> in partnership with <b>Tafa3ul Group</b>, with tech partner <b>DUDES Studio</b> building its digital platform.</p>
+          <div class="kpis" style="margin-top:22px">
+            <div class="kpi"><b>3</b><span>Days, 19–21 Nov 2026</span></div>
+            <div class="kpi"><b>10</b><span>Teams, supported by 9 facilitators</span></div>
+            <div class="kpi"><b>5</b><span>Investors on the investment committee</span></div>
+            <div class="kpi"><b>12</b><span>Simulated months in one game year</span></div>
+          </div>
         </div>
-        <div class="kpis kpis-2">
-          <div class="kpi"><b>3</b><span>Days, 19–21 November 2026</span></div>
-          <div class="kpi"><b>10</b><span>Teams, supported by 9 facilitators</span></div>
-          <div class="kpi"><b>5</b><span>Investors on the investment committee</span></div>
-          <div class="kpi"><b>12</b><span>Simulated months in one game year</span></div>
+        <div class="card">
+          <h4>Registration and selection</h4>
+          <div class="funnel" id="simFunnel" aria-label="Simulation Game registration funnel"></div>
+          <p class="small muted" style="margin-top:14px">Acceptance rate is accepted ÷ registered. Attendance rate is attended ÷ accepted. All figures were confirmed by the organizer and are records, not unique individuals.</p>
+          
         </div>
       </div>
 
-      <!-- Participant experience -->
-      <div class="sub-h" id="sim-journey">
-        <span class="eyebrow">Participant experience</span>
-        <h3>From acceptance message to awards</h3>
+      <!-- 5.3 journey -->
+      <div class="sub-h deep" id="sim-journey">
+        <span class="eyebrow">The participant journey</span>
+        <h3>From acceptance email to awards night</h3>
+        <p class="muted">Steps marked <span class="ev seen">Seen on the day</span> appear in event photography or participant feedback. Steps marked <span class="ev plan">As designed</span> come from the planning documents.</p>
         <div class="scroller journey">
-          <div class="sc-ctl no-print"><button type="button" data-dir="-1" aria-label="Previous step">←</button><button type="button" data-dir="1" aria-label="Next step">→</button></div>
+          <div class="sc-ctl"><button type="button" data-dir="-1" aria-label="Previous step">←</button><button type="button" data-dir="1" aria-label="Next step">→</button></div>
           <div class="track" tabindex="0" id="journeyTrack" aria-label="Participant journey steps"></div>
         </div>
       </div>
 
-      <!-- Onboarding and personas -->
-      <div class="sub-h" id="sim-personas">
-        <span class="eyebrow">Onboarding and personas</span>
-        <div class="spread">
-          <figure><img class="zoomable" src="assets/img/persona/card-as-shared.jpg" width="985" height="980" loading="lazy" decoding="async" alt="A persona card as participants received and shared it: illustrated avatar, fictional name, short bio, sector, experience tags, what the persona can add and what it wants to learn."><figcaption>A persona card as participants received and shared it. The persona, "Alyaa Tahseen", is fictional.</figcaption></figure>
+      <!-- 5.4 onboarding -->
+      <div class="sub-h deep" id="sim-onboarding">
+        <span class="eyebrow">Digital onboarding</span>
+        <div class="spread rev">
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/guide-onboarding-map.jpg" alt="Onboarding process map: acceptance and welcome, path choice, two paths, publishing and submission, follow-up, meeting on Day 1."></div><figcaption>The onboarding map from the team guide. Acceptance leads to a choice of path, a shared publishing step, follow-up, and a mutual-choice meeting on Day 1.</figcaption></figure>
           <div>
-            <h3>Every player arrived as someone else</h3>
-            <p>Each accepted participant received a fictional persona drawn from one of seven sectors, with a work history, skills and ambitions. The persona gave a starting point for conversation without dictating a team, role or salary.</p>
-            <p class="muted">Before Day 1, participants chose how to prepare. Idea owners researched a problem and outlined one idea. Joiners studied their persona and wrote its CV in English. Both paths ended with participants sharing their persona card, clearly marked as fictional.</p>
-            <div class="sectors" aria-label="Persona sectors"><span>Creative</span><span>Technology</span><span>Engineering</span><span>Medical &amp; Healthcare</span><span>Administrative &amp; Management</span><span>Services &amp; Logistics</span><span>Entertainment</span></div>
-          </div>
-        </div>
-        <div class="scroller" style="margin-top:30px">
-          <div class="sc-ctl no-print"><button type="button" data-dir="-1" aria-label="Previous card">←</button><button type="button" data-dir="1" aria-label="Next card">→</button></div>
-          <div class="track" tabindex="0" aria-label="Persona card designs">
-            <figure style="width:min(220px,58vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-story-en.jpg" alt="Persona story card in English: 'You're in the simulation', with the city map, persona name, role, company and player ID."></div><figcaption>Story card, English</figcaption></figure>
-            <figure style="width:min(220px,58vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-story-ar.jpg" alt="Persona story card in Arabic."></div><figcaption>Story card, Arabic</figcaption></figure>
-            <figure style="width:min(220px,58vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-license.jpg" alt="City trade license card issued to a persona, valid 19–21 November 2026."></div><figcaption>City trade license</figcaption></figure>
-            <figure style="width:min(220px,58vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-new-player.jpg" alt="'New player has landed' announcement card."></div><figcaption>"New player has landed"</figcaption></figure>
-            <figure style="width:min(220px,58vw)"><div class="ph" style="aspect-ratio:707/1000"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/docs/guide-onboarding-map.jpg" alt="Onboarding process map: acceptance and welcome, choice of path, preparation, sharing and Day 1 meeting."></div><figcaption>The onboarding map</figcaption></figure>
+            <h3>The game started before the doors opened</h3>
+            <p>Accepted participants received a welcome message with their persona, instructions and a support channel. Then they chose how to prepare:</p>
+            <table class="stack">
+              <thead><tr><th>Path</th><th>What the participant did</th><th>What they brought on Day 1</th></tr></thead>
+              <tbody>
+                <tr><td><b>Develop an idea</b></td><td>Understand a problem, research existing attempts, generate two ideas, pick one, outline it in six boxes</td><td>Problem and research card, chosen idea, a six-box "make your idea work" sheet</td></tr>
+                <tr><td><b>Explore and join</b></td><td>Understand the persona, learn from videos or text, write the persona's CV in English, review it, prepare questions</td><td>An English CV for the fictional persona, a possible contribution, questions for founders</td></tr>
+              </tbody>
+            </table>
+            <p class="small muted" style="margin-top:14px">Both paths ended with a shared task: posting permitted persona details on Instagram and LinkedIn, clearly marked as fictional, then submitting the outputs. A coordinator tracked each platform separately.</p>
           </div>
         </div>
       </div>
 
-      <!-- Mechanics -->
+      <!-- 5.5 dashboard + 5.6 world -->
       <div class="sub-h" id="sim-world">
-        <span class="eyebrow">The simulation mechanics</span>
+        <span class="eyebrow">Inside the dashboard · The simulation world</span>
         <div class="ch-head" style="margin-bottom:24px">
           <h3>A live city, built for three days</h3>
-          <p class="muted">The game ran on a digital layer built by DUDES Studio: a 3D city on the room screens, a ranking screen for the hall, and a control screen for each facilitator. Select a number on the city to read what it shows.</p>
+          <p class="muted">Tech partner DUDES Studio built the game's digital layer at gew.dudes.studio. It had three faces: a 3D city on the room screens, a ranking screen for the hall, and a control screen for each facilitator. Each one did a specific job in the experience.</p>
         </div>
         <figure class="annot" id="cityAnnot">
-          <div class="annot-img"><img class="zoomable" src="assets/img/dashboard/city-map.jpg" srcset="assets/img/dashboard/city-map-sm.jpg 720w, assets/img/dashboard/city-map.jpg 1600w" sizes="(max-width: 900px) 92vw, 820px" width="1600" height="908" loading="lazy" decoding="async" alt="The live 3D city of 'GEW 26 City' along the Shatt al-Arab: company headquarters, the Tafa3ul Bank building, plots for rent, district names, a ranking panel and the Tafa3ul News ticker.">
+          <div class="annot-img"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/dashboard/city-map.jpg" alt="The live 3D city of 'GEW 26 City' along the Shatt al-Arab: company headquarters markers, the Tafa3ul Bank building, plots for rent, district names, a ranking panel and the Tafa3ul News ticker.">
             <button type="button" class="pin" style="left:9%;top:14%" data-n="1" aria-describedby="an1">1</button>
             <button type="button" class="pin" style="left:86%;top:7%" data-n="2" aria-describedby="an2">2</button>
             <button type="button" class="pin" style="left:30%;top:26%" data-n="3" aria-describedby="an3">3</button>
@@ -278,250 +430,492 @@
           <ol class="annot-key">
             <li id="an1"><b>Live ranking.</b> The top four companies by cash, updated as the year runs.</li>
             <li id="an2"><b>"GEW 26 City · Basra · company year · live".</b> The world's name, always on screen.</li>
-            <li id="an3"><b>Company headquarters.</b> One marker for each of the 10 companies, tagged with the current month.</li>
+            <li id="an3"><b>Company headquarters.</b> One marker for each of the 10 companies, placed in the city and tagged with the current month.</li>
             <li id="an4"><b>Tafa3ul Bank.</b> The in-game bank, where every movement of money was recorded.</li>
-            <li id="an5"><b>Plots for rent.</b> Unclaimed sites that were still available to rent.</li>
-            <li id="an6"><b>Real districts.</b> Al-Baradhiya and Al-Tannumah, along a stylized Shatt al-Arab, so the fiction felt like Basra.</li>
-            <li id="an7"><b>Tafa3ul News ticker.</b> The month's headline, with the year's news scrolling below.</li>
+            <li id="an5"><b>Plots for rent.</b> Unclaimed sites (11 and 12) that were still available to rent.</li>
+            <li id="an6"><b>Real districts.</b> Al-Baradhiya and Al-Tannumah, set along a stylized Shatt al-Arab, so the fiction felt like Basra.</li>
+            <li id="an7"><b>Tafa3ul News ticker.</b> The month's headline ("Month 12: Requests before closing") with the year's news scrolling below.</li>
           </ol>
-          <figcaption>The city screen at month 12, the final month of the game year.</figcaption>
+          <figcaption>The city screen at month 12, the final month of the game year. Select a number to highlight its explanation.</figcaption>
         </figure>
         <div class="g2" style="margin-top:36px;align-items:start">
-          <figure><div class="ph nat" style="background:#f6f1e7"><img class="zoomable" src="assets/img/dashboard/hall-ranking.jpg" srcset="assets/img/dashboard/hall-ranking-sm.jpg 720w, assets/img/dashboard/hall-ranking.jpg 1600w" sizes="(max-width: 820px) 92vw, 600px" width="1600" height="916" loading="lazy" decoding="async" alt="Hall screen titled 'Company ranking, month 12 of 12, month closed': ten company cards ranked by cash."></div><figcaption><b>Hall screen.</b> At each month's close, the room saw every company ranked by cash.</figcaption></figure>
-          <figure><div class="ph nat" style="background:#faf7f1"><img class="zoomable" src="assets/img/dashboard/facilitator-screen.jpg" srcset="assets/img/dashboard/facilitator-screen-sm.jpg 720w, assets/img/dashboard/facilitator-screen.jpg 1309w" sizes="(max-width: 820px) 92vw, 600px" width="1309" height="1710" loading="lazy" decoding="async" alt="Facilitator screen for one team: good-action and bad-action buttons, member cards with persona avatars, and a log of recent actions."></div><figcaption><b>Facilitator screen.</b> Facilitators could log a good or bad action for a team or a member, worth +5,000 or −5,000 Dinar. The names shown are fictional personas.</figcaption></figure>
+          <figure><div class="ph" style="aspect-ratio:2300/1316;background:#f6f1e7"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/dashboard/hall-ranking.jpg" alt="Hall screen titled 'Company ranking, month 12 of 12, month closed': ten company cards ranked by cash, each with members present out of team size." style="object-fit:contain"></div><figcaption><b>Hall screen.</b> At each month's close, the room saw every company ranked by cash. The small figure on each card shows team members present out of team size, and the counter at top right shows the total present at that moment.</figcaption></figure>
+          <figure><div class="ph" style="aspect-ratio:1030/1346;background:#faf7f1"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/dashboard/facilitator-screen.jpg" alt="Facilitator screen for team AqarClick: good-action and bad-action buttons for the whole team, member cards with persona avatars, and a log of recent actions worth plus or minus 5,000." style="object-fit:contain"></div><figcaption><b>Facilitator screen.</b> Each facilitator could log a good or bad action for a whole team or for one member, worth +5,000 or −5,000 Dinar, and every action was recorded with its time. Participants' real names are hidden; the names shown are fictional personas.</figcaption></figure>
         </div>
+        <p class="muted deep" style="margin-top:22px;max-width:72ch">The world was deliberately fictional but recognizably local. Real district names and a stylized Shatt al-Arab river sat alongside fictional companies and a fictional bank. The opening script tells players their persona "knows part of the picture", and research about the real market is kept separate from information about the imagined one.</p>
+      </div>
 
-        <h4 style="margin-top:48px">How a decision becomes a balance</h4>
-        <div class="flow" style="margin-top:14px">
+      <!-- 5.7 personas -->
+      <div class="sub-h" id="sim-personas">
+        <span class="eyebrow">Personas and participant identity</span>
+        <div class="ch-head" style="margin-bottom:28px">
+          <h3>Every player arrived as someone else</h3>
+          <p class="muted">Each participant received a fictional persona: a name, a sector, a work history, skills and personal ambitions. The persona gave a starting point for conversation without dictating a team, role or salary. Persona cards were designed for sharing, which turned onboarding into anticipation.</p>
+        </div>
+        <div class="spread" style="margin-bottom:30px">
+          <figure><div class="ph" style="aspect-ratio:985/980;background:#efe7d8"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-as-shared.jpg" alt="A persona card as participants received and shared it: illustrated avatar, fictional name, short bio, sector, three experience tags, 'what I can add to a project' and 'what I want to learn'." style="object-fit:contain"></div><figcaption>A persona card as participants received and shared it. The persona, "Alyaa Tahseen", is fictional.</figcaption></figure>
+          <div>
+            <h4>What every card carried</h4>
+            <ul class="list small">
+              <li><span>Illustrated avatar and fictional name</span><span>Identity</span></li>
+              <li><span>A short bio: what the persona knows and wants to learn next</span><span>Story</span></li>
+              <li><span>One of 7 sectors</span><span>Field</span></li>
+              <li><span>Path: "explore and join" or "develop an idea"</span><span>Role in team formation</span></li>
+              <li><span>Three experience tags</span><span>Skills</span></li>
+              <li><span>"What I can add to a project" and "what I want to learn"</span><span>Conversation starters</span></li>
+            </ul>
+            <p class="small muted" style="margin-top:12px">The same avatars appeared on the facilitator screens during play, so each participant's persona followed them from the onboarding card into the game.</p>
+          </div>
+        </div>
+        <div class="sectors" aria-label="Persona sectors"><span>Creative</span><span>Technology</span><span>Engineering</span><span>Medical &amp; Healthcare</span><span>Administrative &amp; Management</span><span>Services &amp; Logistics</span><span>Entertainment</span></div>
+        <div class="scroller" style="margin-top:28px">
+          <div class="sc-ctl"><button type="button" data-dir="-1" aria-label="Previous card">←</button><button type="button" data-dir="1" aria-label="Next card">→</button></div>
+          <div class="track" tabindex="0" aria-label="Persona card designs">
+            <figure style="width:min(240px,64vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-story-en.jpg" alt="Persona story card in English: 'You're in the simulation', with the city map, persona name, role, company and player ID."></div><figcaption>Story card, English</figcaption></figure>
+            <figure style="width:min(240px,64vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-story-ar.jpg" alt="Persona story card in Arabic: 'دخلت المحاكاة'."></div><figcaption>Story card, Arabic</figcaption></figure>
+            <figure style="width:min(240px,64vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-license.jpg" alt="City trade license card issued to a persona, with licence number and validity 19–21 November 2026."></div><figcaption>City trade license</figcaption></figure>
+            <figure style="width:min(240px,64vw)"><div class="ph" style="aspect-ratio:9/16"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-new-player.jpg" alt="'New player has landed' announcement card."></div><figcaption>"New player has landed"</figcaption></figure>
+            <figure style="width:min(300px,72vw)"><div class="ph sq"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/persona/card-square.jpg" alt="Square-format persona card."></div><figcaption>Square post format</figcaption></figure>
+          </div>
+        </div>
+        <p class="small muted">Early card concepts from the design files, shown with a sample persona ("Noor Al-Basri").</p>
+      </div>
+
+      <!-- 5.8 economy -->
+      <div class="sub-h" id="sim-economy">
+        <span class="eyebrow">Banking and economic system</span>
+        <h3>How a decision becomes a balance</h3>
+        <p class="muted">Each month worked the same way. The engine applied only rules designed in advance, and staff never made up numbers in the room. The currency was the in-game Tafa3ul Dinar.</p>
+        <div class="flow" style="margin-top:22px">
           <div><span class="node">1</span><b>Tafa3ul News</b><p>One market event opens the month: delays, heat, a projects fair, rising customer costs.</p></div>
           <div><span class="node">2</span><b>Strategy</b><p>Each company runs one of four quarterly strategies: Growth, Efficiency, Customer Value or Collaboration.</p></div>
           <div><span class="node">3</span><b>Role decisions</b><p>CEO, Operations, Marketing, Finance and Sales each answer the news by choosing one of four options.</p></div>
-          <div><span class="node">4</span><b>Partnerships</b><p>An optional agreement between two companies counts only when both confirm it.</p></div>
-          <div><span class="node">5</span><b>Engine and bank</b><p>Effects are applied to revenue and cost by rules designed in advance. Each movement is recorded once.</p></div>
+          <div><span class="node">4</span><b>Partnerships</b><p>An optional agreement between two companies counts only when both parties confirm it.</p></div>
+          <div><span class="node">5</span><b>Engine and bank</b><p>Effects are applied as percentages of base revenue and cost. Each movement is recorded once.</p></div>
           <div><span class="node">6</span><b>Monthly report</b><p>Revenue, cost and cash go back to the team, and balances carry into the next month.</p></div>
         </div>
+        <details class="more deep">
+          <summary>Rules that kept the economy fair</summary>
+          <ul class="muted" style="max-width:76ch">
+            <li>News, decisions and partnerships affect only the current month. Balances and arrears carry forward.</li>
+            <li>A decision not confirmed before the deadline has 0% effect. Choosing "continue as before" counts as a recorded decision.</li>
+            <li>Partnerships need both parties' consent. They create no supply chain or inventory, and no cash moves between the two accounts.</li>
+            <li>A player's personal wallet is separate from the company account. A requested investment isn't money received, and an agreed salary isn't a salary paid.</li>
+            <li>The numeric ratios behind each effect are internal design values and aren't published in this report.</li>
+          </ul>
+        </details>
+      </div>
 
-        <div class="levels" style="margin-top:44px">
-          <div class="level"><span class="lv">Level 01 · Day 1</span><h4>Build your business</h4><ul><li>Registration, personas and opening screens</li><li>Founders and joiners form teams by mutual choice</li><li>Business model, roles and salaries agreed</li><li>Pitch preparation</li></ul></div>
-          <div class="level"><span class="lv">Level 02 · Day 2</span><h4>Run your business</h4><ul><li>Final pitch touches</li><li>The investment panel: every team pitches against a timer</li><li>The game year starts: months 1–3</li></ul></div>
-          <div class="level"><span class="lv">Level 03 · Day 3</span><h4>Grow and compete</h4><ul><li>Months 4–12, with news each month</li><li>Final business reports</li><li>Results and the season awards</li></ul></div>
+      <!-- 5.9 mechanics -->
+      <div class="sub-h" id="sim-mechanics">
+        <span class="eyebrow">Game mechanics</span>
+        <h3>Three levels, one game year</h3>
+        <div class="levels" style="margin-top:20px">
+          <div class="level"><span class="lv">Level 01 · Day 1</span><h4>Build your business</h4><p class="small" style="color:var(--sim-ink-2)">Foundation and establishment</p><ul><li>Registration, persona hand-out and opening screens</li><li>Founders and joiners form teams by mutual choice</li><li>Business model, roles and salaries agreed</li><li>Structure-building activity, with no scoring</li><li>Pitch preparation for Day 2</li></ul></div>
+          <div class="level"><span class="lv">Level 02 · Day 2</span><h4>Run your business</h4><p class="small" style="color:var(--sim-ink-2)">Strategy and execution</p><ul><li>Final pitch touches</li><li>Investment committee: every team pitches against a timer</li><li>Investors question, score and decide</li><li>The game year starts: months 1–3</li></ul></div>
+          <div class="level"><span class="lv">Level 03 · Day 3</span><h4>Grow and compete</h4><p class="small" style="color:var(--sim-ink-2)">Operations and closing</p><ul><li>Recap of the first quarter</li><li>Months 4–12, with news each month</li><li>Final business reports</li><li>Results, evaluation and the winning team</li></ul></div>
         </div>
         <div style="margin-top:34px">
           <h4>The year's news calendar</h4>
-          <p class="small muted">Select a month to read its news event.</p>
+          <p class="small muted">Select a month to read its news event. Headlines are translated from the live Tafa3ul News ticker; the descriptions come from the news design sheet.</p>
+          <div class="month-q" aria-hidden="true"><span>Quarter 1</span><span>Quarter 2</span><span>Quarter 3</span><span>Quarter 4</span></div>
           <div class="months" id="months" role="group" aria-label="Game year months"></div>
           <div class="month-detail" id="monthDetail" aria-live="polite"></div>
         </div>
       </div>
 
-      <!-- What three days looked like -->
+      <!-- 5.10 event days -->
       <div class="sub-h" id="sim-days">
-        <span class="eyebrow">The three-day experience</span>
-        <div class="ch-head" style="margin-bottom:26px">
-          <h3>What three days looked like</h3>
-          <p class="muted">A game floor of team tables and city screens, framed by the program's printed boards, partner walls and roll-up banners.</p>
+        <span class="eyebrow">Event days</span>
+        <h3>What the three days looked like</h3>
+        <div class="mosaic" style="margin-top:22px">
+          <figure><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-room-city.jpg" alt="Simulation room with team tables labelled A and D, the city map on screen and facilitators at a whiteboard."></div><figcaption>The game floor: team tables, the city on screen, and facilitators at the planning wall.</figcaption></figure>
+          <figure><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-pitch-wall.jpg" alt="A participant pitches in front of the GEW 2026 Basra sponsor wall while investors watch; a countdown timer is on screen."></div><figcaption>Day 2: a timed pitch to the investment committee.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-structure-closeup.jpg" alt="Close-up of a skewer-and-marshmallow structure on a team table."></div><figcaption>Day 1: building a standing structure together, with no winner and no points.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-dashboard-hands.jpg" alt="A participant sketches an org chart in a notebook, next to a phone and a laptop showing the dashboard."></div><figcaption>Planning roles on paper while checking the dashboard.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-investor.jpg" alt="An investment committee member listens and takes notes at the committee table."></div><figcaption>The investment committee at work.</figcaption></figure>
         </div>
-        <div class="story">
-          <figure class="s-lead"><img class="zoomable" src="assets/img/photos/sim-room-city.jpg" srcset="assets/img/photos/sim-room-city-sm.jpg 720w, assets/img/photos/sim-room-city.jpg 1200w" sizes="(max-width: 820px) 92vw, 720px" width="1200" height="1500" loading="lazy" decoding="async" alt="The game floor: team tables labelled A and D, the city map on screen, and facilitators at a whiteboard."><figcaption>The game floor: team tables, the city on screen and facilitators at the planning wall.</figcaption></figure>
-          <figure class="s-b"><img class="zoomable" src="assets/img/photos/crop-sim-board.jpg" width="771" height="880" loading="lazy" decoding="async" alt="A participant sits in front of the printed Simulation Game programme board for Day 3."><figcaption>The printed programme board, setting out each level of the game.</figcaption></figure>
-          <figure class="s-c"><img class="zoomable" src="assets/img/photos/crop-flag-banner.jpg" width="400" height="870" loading="lazy" decoding="async" alt="A participant works beside Flag's 'Start big' roll-up banner."><figcaption>Silver Sponsor Flag's "Start big" roll-up on the game floor.</figcaption></figure>
+        <div class="g3 printed" style="margin-top:12px">
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/crop-sim-board.jpg" alt="A participant sits in front of the printed Simulation Game programme board." style="object-position:50% 30%"></div><figcaption>The printed programme board set out each level of the game.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/crop-flag-banner.jpg" alt="Flag's 'Start big' roll-up banner on the Simulation Game floor."></div><figcaption>Silver Sponsor Flag's "Start big" roll-up beside a working team.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/crop-sponsor-wall.jpg" alt="The Simulation Game partner wall with the logos of the program's partners and sponsors."></div><figcaption>The partner wall framed every pitch.</figcaption></figure>
         </div>
-        <div class="seq">
-          <figure><img class="zoomable" src="assets/img/photos/sim-structure-closeup.jpg" srcset="assets/img/photos/sim-structure-closeup-sm.jpg 720w, assets/img/photos/sim-structure-closeup.jpg 1200w" sizes="(max-width: 600px) 46vw, 300px" width="1200" height="1500" loading="lazy" decoding="async" alt="Close-up of a skewer-and-marshmallow structure on a team table, with an Asiacell table flag."><figcaption>Day 1: building together, with no winner and no points.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/photos/sim-dashboard-hands.jpg" srcset="assets/img/photos/sim-dashboard-hands-sm.jpg 720w, assets/img/photos/sim-dashboard-hands.jpg 1200w" sizes="(max-width: 600px) 46vw, 300px" width="1200" height="1500" loading="lazy" decoding="async" alt="A participant sketches an org chart in a notebook beside a phone and a laptop showing the dashboard."><figcaption>Planning roles on paper while checking the dashboard.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/photos/crop-dashboard-laptop.jpg" width="661" height="780" loading="lazy" decoding="async" alt="A laptop showing the game dashboard on a team table."><figcaption>The company dashboard during play.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/photos/crop-sponsor-wall.jpg" srcset="assets/img/photos/crop-sponsor-wall-sm.jpg 720w, assets/img/photos/crop-sponsor-wall.jpg 1200w" sizes="(max-width: 600px) 46vw, 300px" width="1200" height="845" loading="lazy" decoding="async" alt="The Simulation Game partner wall with the logos of the program's partners and sponsors."><figcaption>The partner wall, backdrop to every pitch.</figcaption></figure>
-        </div>
+        <details class="more deep">
+          <summary>The planned programme, day by day</summary>
+          <div class="g3" style="margin-top:6px">
+            <div><h4>Day 1 · 08:30–16:45</h4><p class="small muted">Registration and welcome · founders' pitches and team formation · business model and role assignment · lunch · business model development · final refinement and pitch preparation · informal investor tour.</p></div>
+            <div><h4>Day 2 · 09:00–17:30</h4><p class="small muted">Recap and final pitch touches · final Q&amp;A and setup · investment panel (11:00–14:00) · lunch · months 1–3 of the simulation.</p></div>
+            <div><h4>Day 3 · 09:00–17:00</h4><p class="small muted">Recap and orientation · months 4–8 · lunch · months 9–12 · final reports · closing ceremony and winner announcement.</p></div>
+          </div>
+          <p class="small muted">Source: Simulation Game agenda (print edition), whose times are marked as proposed. According to participant feedback, simulated months ran at about 15 minutes each on the day, shorter than planned.</p>
+        </details>
         <div id="simVideos"></div>
       </div>
 
-      <!-- Investment panel -->
-      <div class="sub-h panel-sec" id="sim-panel">
+      <!-- investment panel -->
+      <div class="sub-h" id="sim-panel">
         <span class="eyebrow">The investment panel</span>
-        <div class="panel">
-          <div class="panel-text">
+        <div class="spread">
+          <div>
             <h3>Pitching to an investment committee</h3>
-            <p>Inside the simulation, every team presented its business idea to an investment committee of five investors. Teams explained their concept and business approach against a countdown timer, answered questions about their numbers and assumptions, and negotiated for investment.</p>
-            <p class="muted">Investors then allocated investment according to their own judgment, within the game's framework. For many participants it was a first experience of pitching, of investment decisions, of business communication under pressure, and of how resources get allocated.</p>
-            <div class="sim-flag"><b>Part of the simulation.</b> All investments and allocations were made in the game's currency, the Tafa3ul Dinar. They were not real financial commitments.</div>
-            <h4 style="margin-top:26px">The investment committee</h4>
-            <ul class="names ar" lang="ar" id="investorNames"></ul>
+            <p>Inside the simulation, every team presented its business idea to an investment committee of five investors. Teams explained their concept and business approach against a countdown timer, answered questions about their numbers and assumptions, and negotiated for investment. Investors then allocated simulated investment according to their own judgment, within the game's framework.</p>
+            <p class="muted">For many participants it was a first experience of pitching, of investment decisions, of business communication under pressure, and of how resources are allocated.</p>
+            <div class="note"><b>Part of the simulation.</b> All investments and allocations were made in the game's currency, the Tafa3ul Dinar. They were not real financial commitments.</div>
           </div>
-          <figure class="panel-lead"><img class="zoomable" src="assets/img/photos/sim-pitch-wall.jpg" srcset="assets/img/photos/sim-pitch-wall-sm.jpg 720w, assets/img/photos/sim-pitch-wall.jpg 1200w" sizes="(max-width: 820px) 92vw, 560px" width="1200" height="1500" loading="lazy" decoding="async" alt="A participant pitches in front of the GEW 2026 Basra partner wall while investors watch; a countdown timer is on screen."><figcaption>A timed pitch in front of the partner wall.</figcaption></figure>
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/sim-pitch-close.jpg" alt="A participant presents his company to the investment committee in front of the partner wall."></div><figcaption>Making the case for investment in front of the partner wall.</figcaption></figure>
         </div>
-        <div class="seq seq-3">
-          <figure><img class="zoomable" src="assets/img/new/sim-investment-post.jpg" srcset="assets/img/new/sim-investment-post-sm.jpg 640w, assets/img/new/sim-investment-post.jpg 1080w" sizes="(max-width: 600px) 92vw, 380px" width="1080" height="1350" loading="lazy" decoding="async" alt="Tafa3ul Hub's post introducing the investment committee of The Simulation Game, showing committee members and participants at the panel."><figcaption>Tafa3ul Hub introduced the committee on its channels.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/photos/sim-investor.jpg" srcset="assets/img/photos/sim-investor-sm.jpg 720w, assets/img/photos/sim-investor.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" width="1200" height="1500" loading="lazy" decoding="async" alt="An investment committee member listens and takes notes at the committee table."><figcaption>Questions, notes and decisions at the committee table.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/photos/sim-pitch-close.jpg" srcset="assets/img/photos/sim-pitch-close-sm.jpg 720w, assets/img/photos/sim-pitch-close.jpg 1200w" sizes="(max-width: 600px) 46vw, 380px" width="1200" height="1500" loading="lazy" decoding="async" alt="A participant presents his company to the committee in front of the partner wall."><figcaption>Making the case for investment.</figcaption></figure>
+        <div class="g2 panel-row" style="margin-top:28px;align-items:start">
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/new/sim-investment-post.jpg" alt="Tafa3ul Hub's post introducing the investment committee of The Simulation Game, showing committee members and participants at the panel."></div><figcaption>Tafa3ul Hub introduced the committee on its channels.</figcaption></figure>
+          <div class="card">
+            <h4>The investment committee</h4>
+            <ul class="muted ar" lang="ar" id="investorNames" style="padding-inline-start:0;list-style:none;margin:10px 0 16px"></ul>
+            <ul class="list small">
+              <li><span>Heard</span><span>Every team's timed pitch</span></li>
+              <li><span>Tested</span><span>Numbers, assumptions and reasoning</span></li>
+              <li><span>Negotiated</span><span>The terms each team offered</span></li>
+              <li><span>Decided</span><span>Simulated investment, by their own judgment</span></li>
+            </ul>
+            <p class="small muted" style="margin-top:12px">Respondents rated the committee's expertise and neutrality 4.43 out of 5.</p>
+          </div>
         </div>
       </div>
 
-      <!-- Experts -->
+      <!-- 5.11 guests -->
+      <div class="sub-h deep" id="sim-people">
+        <span class="eyebrow">Guests and contributors</span>
+        <div class="g3">
+          <div class="card"><h4>Investment committee · 5 investors</h4><p class="small muted">The committee heard every team's pitch on Day 2, asked questions and made investment decisions in game currency only. No real funding was offered or implied.</p></div>
+          <div class="card"><h4>Facilitators · 9</h4><p class="small muted">Facilitators explained each task, supported dialogue, separated facts from assumptions, tracked progress, decided in-game rewards and fines, and escalated issues. Respondents rated their guidance 4.38 out of 5.</p><ul class="muted ar" lang="ar" style="padding-inline-start:0;list-style:none;margin:10px 0 0;columns:2"><li>بدور صلاح</li><li>محمد عماد</li><li>محمد حلفي</li><li>حيدر عبد</li><li>منار يوسف</li><li>هدى حازم</li><li>مسلم عقيل</li><li>ايمان كريم</li><li>حسين محمد</li></ul></div>
+          <div class="card"><h4>Design, platform and sponsor</h4><p class="small muted">Tafa3ul Group partnered with Tafa3ul Hub on the design and development of the game. DUDES Studio provided the dashboard and city map. Flag, a training and development company, was the event's Silver Sponsor; its "Start big" roll-up banner stood on the game floor.</p></div>
+        </div>
+      </div>
+
+      <!-- expert coordination -->
       <div class="sub-h" id="sim-experts">
-        <span class="eyebrow">Expert involvement</span>
+        <span class="eyebrow">Behind the experience · Expert coordination</span>
         <div class="ch-head" style="margin-bottom:28px">
           <h3>Preparing the people behind the simulation</h3>
-          <p class="muted">Before the program, Tafa3ul Hub briefed its facilitators and investors by email. The two examples below set out what the Simulation Game is, the role the expert would play and why their perspective mattered.</p>
+          <p class="muted">Before the program, Tafa3ul Hub briefed its facilitators and investors by email. Each letter opened with a line of Arabic wisdom, explained the Simulation Game and set out the expert's role, so everyone arrived with the same understanding of the experience.</p>
         </div>
-        <div class="emails">
-          <figure><img class="zoomable" src="assets/img/emails/email-facilitators.jpg" srcset="assets/img/emails/email-facilitators-sm.jpg 720w, assets/img/emails/email-facilitators.jpg 1200w" sizes="(max-width: 820px) 92vw, 600px" width="1200" height="904" loading="lazy" decoding="async" alt="Briefing email to a facilitator: it opens with an Arabic saying, describes the Simulation Game and explains the facilitator's role of staying close to one or two teams for all three days."><figcaption><b>To facilitators.</b> Stay close to one or two teams for three days, and help them work things out without giving the answers.</figcaption></figure>
-          <figure><img class="zoomable" src="assets/img/emails/email-investors.jpg" srcset="assets/img/emails/email-investors-sm.jpg 720w, assets/img/emails/email-investors.jpg 1200w" sizes="(max-width: 820px) 92vw, 600px" width="1200" height="825" loading="lazy" decoding="async" alt="Briefing email to an investor: it opens with a line by Al-Mutanabbi, describes the investment panel and states that all investments are part of the simulation."><figcaption><b>To investors.</b> Question assumptions, test the numbers and invest by your own judgment, within the game.</figcaption></figure>
+        <div class="mails">
+          <figure class="mail">
+            <div class="mail-head"><span class="mail-to">To facilitators</span><span class="mail-date">15 Nov 2026</span></div>
+            <div class="mail-img"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/emails/email-facilitators.jpg" srcset="assets/img/emails/email-facilitators-sm.jpg 720w, assets/img/emails/email-facilitators.jpg 1200w" sizes="(max-width: 820px) 92vw, 560px" width="1200" height="904" alt="Briefing email to a facilitator: it opens with the Arabic saying 'Being told about something is not the same as seeing it for yourself', describes the Simulation Game and explains the facilitator's role."></div>
+            <figcaption><b>The role:</b> stay close to one or two teams for all three days, and help them work things out without giving the answers.</figcaption>
+          </figure>
+          <figure class="mail">
+            <div class="mail-head"><span class="mail-to">To investors</span><span class="mail-date">16 Nov 2026</span></div>
+            <div class="mail-img"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/emails/email-investors.jpg" srcset="assets/img/emails/email-investors-sm.jpg 720w, assets/img/emails/email-investors.jpg 1200w" sizes="(max-width: 820px) 92vw, 560px" width="1200" height="825" alt="Briefing email to an investor: it opens with a line by Al-Mutanabbi, describes the investment panel and states that all investments are part of the simulation."></div>
+            <figcaption><b>The role:</b> question assumptions, test the numbers and invest by your own judgment, within the game.</figcaption>
+          </figure>
         </div>
-        <p class="small muted" style="margin-top:12px">Recipient and contact details are hidden.</p>
-        <div class="experts">
-          <div>
-            <h4>Facilitators · 9</h4>
-            <p class="small muted">They explained each task, supported dialogue, separated facts from assumptions, logged in-game rewards and fines, and escalated issues.</p>
-            <ul class="names ar cols" lang="ar" id="facilitatorNames"></ul>
-          </div>
-          <div>
-            <h4>Investment committee · 5</h4>
-            <p class="small muted">They heard every team's pitch, asked questions and made investment decisions in the game's currency.</p>
-            <ul class="names ar" lang="ar" id="investorNames2"></ul>
-          </div>
-        </div>
+        <p class="small muted" style="margin-top:14px">Click an email to read it in full. Recipient and contact details are hidden.</p>
       </div>
 
-      <!-- Awards -->
-      <div class="sub-h" id="sim-awards">
-        <span class="eyebrow">Awards and winning projects</span>
-        <div class="ch-head" style="margin-bottom:28px">
-          <h3>Seven season awards</h3>
-          <p class="muted">Each award was decided by the game's own results at the end of the year. No project could win more than one award, so seven different projects were recognized. All results are in-game performance, measured in Tafa3ul Dinar.</p>
+      <!-- 5.12 outcomes -->
+      <div class="sub-h" id="sim-outcomes">
+        <span class="eyebrow">Simulation outcomes</span>
+        <div class="ch-head" style="margin-bottom:26px">
+          <h3>Seven awards, decided by the game's own numbers</h3>
+          <p class="muted">At the end of the game year the results were revealed award by award. No project could win more than one award, so each award after the first went to a project that hadn't yet won.</p>
         </div>
-        <div class="awards2" id="awards"></div>
+        <div class="award-grid" id="awards"></div>
+        <div class="note" style="margin-top:24px"><b>How to read these results.</b> All amounts are in Tafa3ul Dinar, the game's currency. They describe performance inside the simulation, not real businesses or revenue. All 10 teams completed the game year and were ranked.</div>
       </div>
 
-      <!-- Feedback -->
+      <!-- participant feedback -->
       <div class="sub-h" id="sim-feedback">
         <span class="eyebrow">Participant feedback</span>
-        <div class="ch-head" style="margin-bottom:28px">
-          <h3>What participants took away</h3>
-          <p class="muted">21 participants answered the post-program feedback form. They valued the realism, the people around them and the absence of lectures.</p>
+        <div class="ch-head" style="margin-bottom:24px">
+          <h3>Participant Feedback · 21 respondents</h3>
+          <p class="muted">Participants rated the venue, the investment committee and the facilitators highest. They were most critical of how clearly the rules and schedule were explained, which is the clearest brief for the next edition.</p>
         </div>
-        <div class="fb">
-          <div class="fb-chart">
-            <h4>Learning and support, rated 1–5</h4>
-            <div class="lk-legend"><span><i class="c1"></i>1</span><span><i class="c2"></i>2</span><span><i class="c3"></i>3</span><span><i class="c4"></i>4</span><span><i class="c5"></i>5</span><span style="margin-inline-start:auto">Average</span></div>
-            <div class="lk" id="simLikert"></div>
-          </div>
-          <div class="fb-side">
-            <div class="fb-stat"><b>15<small>of 21</small></b><span>Said the experience was better or much better than they expected</span></div>
-            <div class="fb-stat"><b>17<small>of 21</small></b><span>Said it was their first program of this kind</span></div>
-          </div>
-        </div>
-        <div class="quotes" id="quotesSim" style="margin-top:30px"></div>
-      </div>
+        <p class="small muted">Share of respondents at each point of the 1–5 scale, sorted by average. Hover over or tap a bar to see the counts.</p>
+        <div class="lk-legend"><span><i class="c1"></i>1 · poor</span><span><i class="c2"></i>2</span><span><i class="c3"></i>3</span><span><i class="c4"></i>4</span><span><i class="c5"></i>5 · excellent</span><span style="margin-inline-start:auto">Average</span></div>
+        <div class="lk" id="simLikert"></div>
 
+        <div class="g3" style="margin-top:36px">
+          <div class="card"><h4>Expectations</h4><div class="bars" id="simExpect"></div></div>
+          <div class="card"><h4>Facilitator balance</h4><div class="bars" id="simBalance"></div></div>
+          <div class="card"><h4>Who took part</h4><ul class="list small"><li><span>First program of this kind</span><b>17 of 21</b></li><li><span>Team members</span><b>17 of 21</b></li><li><span>Idea owners (team leads)</span><b>4 of 21</b></li></ul></div>
+        </div>
+
+        <div class="sub-h">
+          <h3>In their words</h3>
+          <div class="quotes" id="quotesSim"></div>
+          <details class="more deep">
+            <summary>What Simulation participants want improved</summary>
+            <div class="g2">
+              <ul class="muted">
+                <li><b>More time per simulated month.</b> Several respondents said about 15 minutes wasn't enough to think, review reports and coordinate roles.</li>
+                <li><b>Clearer win rules,</b> with the winning criteria and data shown on screen.</li>
+                <li><b>A more stable platform</b> and internet connection, plus more precise news details.</li>
+                <li><b>No idle gap</b> between the Day 2 pitches and the start of the game year.</li>
+              </ul>
+              <ul class="muted">
+                <li><b>Tangible prizes</b>, which one respondent compared with GEW events in other provinces.</li>
+                <li><b>A pre-event orientation</b> or workshop, and an interview step before acceptance.</li>
+                <li><b>More food variety</b> across three long days.</li>
+                <li><b>A longer format</b>, such as four days, or monthly decisions spread over two days.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- =====================================================================
-     03 · FROM IDEA TO CONNECTION
-     ===================================================================== -->
-<section class="ch sec fic" id="fic" data-title="From Idea to Connection" aria-labelledby="h-fic">
+<!-- ================= 06 FROM IDEA TO CONNECTION ================= -->
+<section data-group="fic" class="ch fic" id="fic" data-title="From Idea to Connection" aria-labelledby="h-fic">
   <div class="fic-open">
-    <img class="bg" src="assets/img/new/fic-pitch-zeer.jpg" srcset="assets/img/new/fic-pitch-zeer-sm.jpg 760w, assets/img/new/fic-pitch-zeer.jpg 1400w" sizes="100vw" width="1400" height="1750" loading="lazy" decoding="async" alt="A participant presents the Zeer Cooling Boxes concept to the room, with its 3D model on screen beside the GEW 2026 Basra partner wall.">
+    <img decoding="async" loading="lazy" class="bg" src="assets/img/photos/fic-pitch-cupmachine.jpg" alt="A participant presents the 'Cup Return & Wash Machine' concept to the room, with the product visual on screen.">
     <div class="wrap">
       <span class="ch-no">03 · Program 2 · 22 November 2026</span>
       <h2 id="h-fic">From Idea to Connection</h2>
-      <p class="lede" style="max-width:58ch">Six real Basra problems. One evening. Every product began as the participants' own sketch or design, and the evening ended with a room of professionals meeting with purpose.</p>
+      <p class="lede" style="max-width:58ch">Six real Basra problems. One evening. Every product began as the participants' own sketch, and every team left having met people they wouldn't otherwise have met.</p>
     </div>
   </div>
   <div class="band" style="padding-top:clamp(20px,3vw,40px)">
     <div class="wrap">
-
-      <!-- Concept -->
       <div class="spread">
         <div>
-          <span class="eyebrow">Event concept and objectives</span>
-          <h3>Why a physical product, and why from the participants' own sketches</h3>
-          <p>The audience was professionals and business owners, people who usually solve problems with software, spreadsheets and meetings. This program asked them to design something you can hold, for a real person in Basra, within real constraints. Teams worked without AI or web search, sketching by hand or digitally, and app-only ideas weren't allowed.</p>
-          <p class="muted">The division of work was deliberate. Teams owned the idea and its sketch or design. The organizing team then used AI-assisted 3D tools to develop every approved sketch into a 3D concept model in the same way, so each concept was presented faithfully and on equal terms. The evening was designed as a collaborative experience, not a competition.</p>
-          <h4 style="margin-top:26px">A four-hour evening in two parts</h4>
-          <div class="evening" id="evening" style="margin-top:12px" role="img" aria-label="Product part of the evening: welcome and challenge reveal 25 minutes; ideas 90 minutes; submit, visualize and prepare the presentation 70 minutes; six team presentations 35 minutes. A structured networking session completed the evening."></div>
-          <div class="ev-legend" id="evLegend"></div>
-          <p class="small muted" style="margin-top:10px">The product part as scheduled, followed by a structured networking session.</p>
+          <h3>Why a physical product, and why by hand</h3>
+          <p>The audience was professionals and business owners, people who usually solve problems with software, spreadsheets and meetings. This program asked them to design something you can hold, for a real person in Basra, within real constraints. Teams worked without AI or web search, sketching by hand or digitally, and app-only ideas weren't allowed. One respondent said the evening brought them back to thinking about physical products, "which we've forgotten in the digital age".</p>
+          <p class="muted deep">The division of labour was deliberate. Teams owned the idea and its sketch or digital design. The organizing team then used AI-assisted 3D development to turn each approved concept into an interactive 3D model, in the same way for every team, so each concept was presented faithfully and on equal terms. The evening was designed as a collaborative experience, not a competition.</p>
         </div>
-        <figure><img class="zoomable" src="assets/img/new/fic-team-banner.jpg" srcset="assets/img/new/fic-team-banner-sm.jpg 760w, assets/img/new/fic-team-banner.jpg 1400w" sizes="(max-width: 820px) 92vw, 520px" width="1400" height="1750" loading="lazy" decoding="async" alt="Participants read a printed challenge sheet at a table by the window, in front of a Tafa3ul Hub banner reading 'Every Change Starts With U'."><figcaption>A team reads its challenge beside the Tafa3ul Hub banner.</figcaption></figure>
+        <div class="card">
+          <h4>Registration and selection</h4>
+          <div class="funnel" id="ficFunnel" aria-label="From Idea to Connection registration funnel"></div>
+          <p class="small muted" style="margin-top:14px">Organizer-confirmed records. The more selective intake (44.1%) reflects a smaller, professional cohort.</p>
+        </div>
       </div>
 
-      <!-- Challenges -->
+      <!-- 6.3 architecture -->
+      <div class="sub-h" id="fic-architecture">
+        <span class="eyebrow">Experience architecture</span>
+        <h3>A four-hour evening in two parts</h3>
+        <div class="evening" id="evening" style="margin-top:18px" role="img" aria-label="Product part of the evening: welcome and challenge reveal 25 minutes; ideas 90 minutes; submit, visualize and prepare the presentation 70 minutes; six team presentations 35 minutes. A structured networking session completed the evening."></div>
+        <div class="ev-legend" id="evLegend"></div>
+        <p class="small muted" style="margin-top:10px">The product part as scheduled in the event deck. A structured networking session made up the evening's second part.</p>
+        <div class="g3" style="margin-top:28px">
+          <div class="card"><h4>6 teams of 6–7</h4><p class="small muted">Each table held one team. Name cards assigned the seats, and roles were shared: timekeeper, scribe, sketch lead and one or two presenters.</p></div>
+          <div class="card"><h4>Facilitator approval</h4><p class="small muted">Before visualization, a facilitator checked each concept: complete, physical, within the challenge limits, and explained by its sketch. Once submitted, a concept was fixed.</p></div>
+          <div class="card"><h4>Structured networking</h4><p class="small muted">The second part of the evening was a structured networking session in three steps: who I am, what I need and what I can offer. It is described in detail below.</p></div>
+        </div>
+      </div>
+
+      <!-- 6.4 cases -->
       <div class="sub-h" id="fic-cases">
-        <span class="eyebrow">Product design challenges</span>
+        <span class="eyebrow">The cases</span>
         <div class="ch-head" style="margin-bottom:26px">
           <h3>Six sealed envelopes, six real problems</h3>
           <p class="muted">Each challenge named a real user, framed a "how might we" question and set hard constraints, including an estimated cost cap. Teams opened their envelopes only on the signal.</p>
         </div>
         <div class="cases" id="cases"></div>
-      </div>
-
-      <!-- AI 3D showcase -->
-      <div class="sub-h" id="fic-3d">
-        <span class="eyebrow">AI-powered 3D product development</span>
-        <div class="ch-head" style="margin-bottom:26px">
-          <h3>From human creativity to interactive 3D products</h3>
-          <p class="muted">Each team owned its idea and sketched it, by hand or as a digital design. Later the same evening, the organizing team used AI-assisted 3D development to turn every approved concept into an interactive model, presented on screen to the whole room. Choose a product to follow its journey, then explore the model right here.</p>
-        </div>
-        <div class="pipeline">
-          <div><span class="who team">Team</span><b>Problem card</b>User, moment, "how might we…?"</div>
-          <div><span class="who team">Team</span><b>Crazy 8s</b>Eight ideas in eight minutes, alone and silent</div>
-          <div><span class="who team">Team</span><b>Share and vote</b>Cluster, dot-vote, build the strongest</div>
-          <div><span class="who team">Team</span><b>Annotated sketch</b>Parts, steps, size, materials, cost, risk</div>
-          <div><span class="who org">Facilitator</span><b>Approval</b>Complete, physical, within limits</div>
-          <div><span class="who org">Organizers</span><b>AI-assisted 3D</b>An interactive model faithful to the concept</div>
-          <div><span class="who team">Team</span><b>Three-minute presentation</b>Shared with the whole room</div>
-        </div>
-
-        <div class="showcase" id="fic-products">
-          <div class="ps-steps no-print" aria-hidden="true"><span><b>1</b>The challenge</span><span><b>2</b>The original sketch</span><span><b>3</b>The interactive 3D product</span></div>
-          <div class="prod-tabs" role="tablist" aria-label="Product concepts" id="prodTabs"></div>
-          <div id="prodPanels"></div>
-          <p class="small muted" style="margin-top:18px">The concepts are collaborative creative outputs and presentation models, not engineering drawings or manufactured products. Each 3D viewer loads only when you choose to explore it, and only one runs at a time. If your device can't display 3D, the viewer shows a still image instead.</p>
-        </div>
-
-        <div class="g2 pres" style="margin-top:44px">
-          <figure><img class="zoomable" src="assets/img/photos/fic-intro-wall.jpg" srcset="assets/img/photos/fic-intro-wall-sm.jpg 720w, assets/img/photos/fic-intro-wall.jpg 1200w" sizes="(max-width: 820px) 92vw, 600px" width="1200" height="1500" loading="lazy" decoding="async" alt="A participant addresses the room in front of the From Idea to Connection event wall."><figcaption>Speaking to the room in front of the event wall.</figcaption></figure>
+        <div class="spread rev" style="margin-top:34px">
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/new/fic-team-banner.jpg" srcset="assets/img/new/fic-team-banner-sm.jpg 760w, assets/img/new/fic-team-banner.jpg 1400w" sizes="(max-width: 820px) 92vw, 480px" alt="Participants read a printed challenge sheet at a table by the window, in front of a Tafa3ul Hub banner reading 'Every Change Starts With U'."></div><figcaption>A team works through its challenge beside the Tafa3ul Hub banner.</figcaption></figure>
           <div>
-            <h4>Presenting to the room</h4>
-            <p class="muted">Each team gave a three-minute presentation in three slides: the problem and user, the product and how it works, and why it works, with its 3D model on screen. The presentations shared ideas and opened the conversations that followed. They were not entries in a contest.</p>
+            <h4>Opening the envelope</h4>
+            <p class="muted">Each team met its user for the first time on paper: a name, an age, a moment in the day and a constraint that ruled out the obvious answer. The first task was to understand that person before designing anything.</p>
           </div>
         </div>
-        <div id="ficVideos"></div>
       </div>
 
-      <!-- Networking -->
+      <!-- 6.5 idea to product -->
+      <div class="sub-h" id="fic-products">
+        <span class="eyebrow">AI-powered 3D product development</span>
+        <h3>From the participants' sketches to interactive 3D products</h3>
+        <p class="muted" style="max-width:72ch">Each product below follows the same journey: the challenge, the participants' own sketch or digital design, and the interactive AI-assisted 3D model developed from it. Choose a team, then explore the model without leaving the report.</p>
+        <div class="pipeline" style="margin:20px 0 34px">
+          <div><span class="who team">Team</span><b>Problem card</b>User, moment, "how might we…?"</div>
+          <div><span class="who team">Team</span><b>Crazy 8s</b>8 ideas in 8 minutes, alone and silent</div>
+          <div><span class="who team">Team</span><b>Share and vote</b>Cluster, dot-vote, build the strongest</div>
+          <div><span class="who team">Team</span><b>Sketch or digital design</b>Parts, steps, size, materials, cost, risk</div>
+          <div><span class="who org">Facilitator</span><b>Approval</b>Complete, physical, within limits</div>
+          <div><span class="who org">Organizers</span><b>AI-assisted 3D</b>An interactive model faithful to the concept</div>
+          <div><span class="who team">Team</span><b>3-minute presentation</b>Shared with the whole room</div>
+        </div>
+        <div class="ps-steps no-print" aria-hidden="true"><span><b>1</b>The challenge</span><span><b>2</b>The original sketch or design</span><span><b>3</b>The interactive 3D product</span></div>
+        <div class="prod-tabs" role="tablist" aria-label="Product concepts" id="prodTabs"></div>
+        <div id="prodPanels"></div>
+        <p class="small muted" style="margin-top:18px">The concepts were developed from each team's facilitator-approved submission. They are collaborative creative outputs and presentation models, not engineering drawings, manufactured products or commercial launches. Each 3D viewer loads only when you choose to explore it, and only one runs at a time.</p>
+      </div>
+
+      <!-- 6.6/6.7 presentations -->
+      <div class="sub-h" id="fic-presentations">
+        <span class="eyebrow">Teams, facilitators and presentations</span>
+        <div class="g2" style="align-items:start">
+          <div>
+            <h3>Presenting to the room</h3>
+            <p class="muted">Each team presented its concept to everyone in the room, with the 3D visual it had received on screen. The presentations shared ideas and set up the conversations that followed. They were not entries in a contest.</p>
+            <ul class="list">
+              <li><span>Format</span><span>3-minute presentation per team</span></li>
+              <li><span>Slides</span><span>3: problem and user · product and how it works · why it works</span></li>
+              <li><span>Running order</span><span>Six teams in one round, from 7:05 PM</span></li>
+              <li><span>Hand-off</span><span>Final files shared by 7:00 PM</span></li>
+            </ul>
+            <figure style="margin-top:22px"><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/new/fic-pitch-zeer.jpg" srcset="assets/img/new/fic-pitch-zeer-sm.jpg 760w, assets/img/new/fic-pitch-zeer.jpg 1400w" sizes="(max-width: 820px) 92vw, 560px" alt="A participant presents the Zeer Cooling Boxes concept, with its 3D model on screen beside the GEW 2026 Basra partner wall."></div><figcaption>Team F presents the Zeer Cooling Boxes with its 3D model on screen.</figcaption></figure>
+          </div>
+          <div>
+            <h3>Who did what</h3>
+            <ul class="list">
+              <li><span>Teams of 6–7</span><span>Idea, hand sketch, presentation</span></li>
+              <li><span>Facilitators</span><span>Guidance and concept approval</span></li>
+              <li><span>Organizing team</span><span>3D visualization of every approved concept</span></li>
+            </ul>
+            <p class="small muted" style="margin-top:14px">Roles within each team were shared: timekeeper, scribe, sketch lead and one or two presenters.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6.8 networking -->
       <div class="sub-h" id="fic-networking">
-        <span class="eyebrow">Structured networking methodology</span>
+        <span class="eyebrow">Networking as a designed experience</span>
         <div class="ch-head" style="margin-bottom:26px">
           <h3>Who I am, what I need, what I can offer</h3>
-          <p class="muted">The networking session was designed so that it didn't depend on chance conversations. Every participant stood up and answered the same three questions in turn, so everyone in the room heard what each person was looking for and what each person could give.</p>
+          <p class="muted">The networking session was designed so that it didn't depend on chance conversations. Every participant stood up and answered the same three questions in turn. As a result, everyone in the room heard what each person was looking for and what each person could give.</p>
         </div>
         <ol class="net-steps">
           <li><span class="n">1</span><b>Introduce yourself</b><span class="q">Who I am</span><p>Each participant stood and introduced themselves to the whole group.</p></li>
-          <li><span class="n">2</span><b>Express your needs</b><span class="q">What I need</span><p>The connection, support, expertise or opportunity they were looking for.</p></li>
+          <li><span class="n">2</span><b>Express your needs</b><span class="q">What I need</span><p>The professional connection, support, expertise or opportunity they were looking for.</p></li>
           <li><span class="n">3</span><b>Offer your value</b><span class="q">What I can offer</span><p>How they could help others through their skills, experience, knowledge, resources or connections.</p></li>
         </ol>
-        <div class="spread rev" style="margin-top:34px">
-          <figure><img class="zoomable" src="assets/img/photos/fic-digitalzone.jpg" srcset="assets/img/photos/fic-digitalzone-sm.jpg 720w, assets/img/photos/fic-digitalzone.jpg 1200w" sizes="(max-width: 820px) 92vw, 460px" width="1200" height="1500" loading="lazy" decoding="async" alt="Two participants review a printed sheet in front of a Digital Zone roll-up banner."><figcaption>Participants beside the Digital Zone roll-up.</figcaption></figure>
+        <p class="muted" style="margin-top:18px;max-width:72ch">The method was built to be <strong>purposeful</strong>, because every introduction ends in a concrete need. It is <strong>reciprocal</strong>, because each need is paired with an offer. And it is <strong>relevant</strong>, because people can find each other by what they actually need, not by job title alone.</p>
+        <div class="spread" style="margin-top:34px">
+          <figure><div class="ph tall"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/fic-intro-wall.jpg" alt="A participant addresses the room in front of the From Idea to Connection event wall."></div><figcaption>Speaking to the room in front of the From Idea to Connection wall.</figcaption></figure>
           <div>
-            <h4>Purposeful, reciprocal, relevant</h4>
-            <p class="muted">The method is <strong>purposeful</strong>, because every introduction ends in a concrete need. It is <strong>reciprocal</strong>, because each need is paired with an offer. And it is <strong>relevant</strong>, because people find each other by what they actually need, not by job title alone.</p>
+            <h4>What the six respondents reported</h4>
+            <p class="small muted">With only six responses, these figures are counts of individual answers, not percentages for the whole group.</p>
+            <ul class="list small">
+              <li><span>The networking method helped me meet new people (5 out of 5)</span><b>4 of 6</b></li>
+              <li><span>It helped me present my skills and needs (4 or 5 out of 5)</span><b>4 of 6</b></li>
+              <li><span>More effective than traditional networking (4 or 5 out of 5)</span><b>4 of 6</b></li>
+              <li><span>Gained an exchange of experience and knowledge</span><b>6 of 6</b></li>
+            </ul>
+            <h4 style="margin-top:22px">Did they meet potential collaborators?</h4>
+            <div class="bars" id="ficMet" style="margin:12px 0 18px"></div>
+            <h4>After the event</h4>
+            <div class="bars" id="ficContact" style="margin:12px 0 18px"></div>
+            <div class="note deep"><b>Participant suggestion:</b> one respondent found the open introduction round slow, and suggested quick icebreakers to mix people before the "who I am" step. The feedback also asked for more balanced team composition, including gender mix.</div>
           </div>
         </div>
       </div>
 
-      <!-- Feedback -->
-      <div class="sub-h" id="fic-feedback">
-        <span class="eyebrow">Participant feedback</span>
-        <div class="ch-head" style="margin-bottom:28px">
-          <h3>What participants took away</h3>
-          <p class="muted">Six participants answered the feedback form. With a sample this small, results are shown as counts of individual answers, not percentages.</p>
+      <!-- 6.9/6.10 journey + outcomes -->
+      <div class="sub-h" id="fic-outcomes">
+        <span class="eyebrow">Event outcomes</span>
+        <div class="kpis">
+          <div class="kpi"><b>6</b><span>Problem cards and concept submissions</span></div>
+          <div class="kpi"><b>6</b><span>Interactive AI-assisted 3D concept models</span></div>
+          <div class="kpi"><b>6</b><span>Three-slide team presentations</span></div>
+          <div class="kpi"><b>4<small>of 6</small></b><span>Respondents met someone they could work with</span></div>
         </div>
-        <div class="fic-fb" id="ficFb"></div>
+        <div class="g2 deep" style="margin-top:30px">
+          <figure><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/fic-digitalzone.jpg" alt="Two participants review a printed sheet in front of a Digital Zone roll-up banner." style="object-position:50% 30%"></div><figcaption>Participants review a printed sheet beside the Digital Zone roll-up.</figcaption></figure>
+          <figure><div class="ph wide"><img decoding="async" class="zoomable" loading="lazy" src="assets/img/photos/fic-pitch-cupmachine.jpg" alt="Team D presents the Cup Return and Wash Machine with its visual on screen." style="object-position:50% 25%"></div><figcaption>A team presents its concept with the organizer-made visual on screen.</figcaption></figure>
+        </div>
       </div>
 
+      <!-- participant feedback -->
+      <div class="sub-h" id="fic-feedback">
+        <span class="eyebrow">Participant feedback</span>
+        <div class="ch-head" style="margin-bottom:24px">
+          <h3>Participant Feedback · 6 respondents</h3>
+          <p class="muted">With 6 responses out of 50 attendees, results are shown as counts of individual answers, not percentages for the whole group.</p>
+        </div>
+        <div class="fic-fb" id="ficFb"></div>
+        <div id="ficVideos"></div>
+        <details class="more deep">
+          <summary>Method, scales and data notes</summary>
+          <ul class="muted small" style="max-width:80ch">
+            <li>Data sources: Google Forms exports for both programs, collected 28 Nov – 1 Dec 2026. There were no duplicate submissions.</li>
+            <li>Averages are shown only for 1–5 scales. Categorical questions are reported as counts.</li>
+            <li>The two events used different questionnaires, so they aren't compared side by side.</li>
+            <li>Quotes are translated from Iraqi Arabic, with the original shown underneath. They are anonymous, and names mentioned in responses have been removed.</li>
+            <li>One Simulation question about skills development is excluded. All 21 respondents chose the same option, which suggests the form offered only one answer.</li>
+            <li>These are immediate post-event perceptions, not measures of long-term impact.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 13 TAKEAWAYS ================= -->
+<section data-group="" class="ch band closing" id="takeaways" data-title="Takeaways" aria-labelledby="h-take">
+  <div class="wrap">
+    <span class="ch-no" style="color:var(--saffron)">Key takeaways</span>
+    <h2 id="h-take">The world needs what you build, so build places to practise it</h2>
+    <div class="g2" style="margin-top:36px;align-items:start">
+      <div>
+        <h3 style="color:#fff">What the evidence shows</h3>
+        <ul style="color:#dcdff7">
+          <li>Two designed programs reached a selective audience: 110 attendances from 256 applications, with attendance above 83% at both programs.</li>
+          <li>Simulation respondents rated the experience 4.38/5. They valued the realism, the people and the absence of lectures.</li>
+          <li>The game produced measurable in-game results: ten companies ranked and seven awards decided by revenue, margin, partnerships and recovery.</li>
+          <li>The sketch-to-AI-assisted-3D method worked. 5 of 6 From Idea to Connection respondents said the model helped them picture their own product.</li>
+          <li>The programs travelled beyond the room. Participants shared their personas before Day 1, and GEW 2026 content passed a million social media views.</li>
+          <li>Partners were visible where participants actually worked, from table flags to the pitch wall.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="color:#fff">Opportunities for a future edition</h3>
+        <p class="small" style="color:#c6caef">These are proposals drawn from feedback and observation. None has been approved.</p>
+        <ul style="color:#dcdff7">
+          <li>Give each simulated month more time, and show the winning criteria with live data on screen.</li>
+          <li>Run a short orientation session before Day 1 and add a readiness step to selection.</li>
+          <li>Strengthen platform and connectivity resilience, with an offline fallback for every round.</li>
+          <li>Offer tangible prizes, and consider real-world follow-up for the strongest projects.</li>
+          <li>Formalize the From Idea to Connection networking as a documented method, and balance team composition.</li>
+          <li>Track outcomes 3–6 months later to test longer-term impact.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 14 CREDITS ================= -->
+<section data-group="" class="ch band" id="credits" data-title="Credits" aria-labelledby="h-credits">
+  <div class="wrap">
+    <div class="ch-head">
+      <div><span class="ch-no">Credits, methodology and acknowledgments</span><h2 id="h-credits">The people and the evidence</h2></div>
+      <p class="lede">Thanks to every participant, facilitator, investor, partner and sponsor who helped build GEW 2026 in Basra.</p>
+    </div>
+    <div class="g3">
+      <div>
+        <h4>Organizer</h4><p class="muted">Tafa3ul Hub, powered by Tafa3ul Group</p>
+        <h4>Simulation Game design partner</h4><p class="muted">Tafa3ul Group</p>
+        <h4>Tech partner</h4><p class="muted">DUDES Studio — dashboard and city map</p>
+        <h4>Simulation Game facilitators</h4>
+        <ul class="muted ar" lang="ar" style="padding-inline-start:0;list-style:none">
+          <li>بدور صلاح</li><li>محمد عماد</li><li>محمد حلفي</li><li>حيدر عبد</li><li>منار يوسف</li><li>هدى حازم</li><li>مسلم عقيل</li><li>ايمان كريم</li><li>حسين محمد</li>
+        </ul>
+        <div id="creditInvestors"></div>
+      </div>
+      <div>
+        <h4>Data sources</h4>
+        <ul class="muted small">
+          <li>Registration, acceptance and attendance: organizer-confirmed figures (attendance: 60 and 50).</li>
+          <li>Simulation results: the season-awards reveal page.</li>
+          <li>Feedback: two Google Forms exports (21 and 6 responses).</li>
+          <li>Design: Simulation agenda; Onboarding and Day 1 team guide; roles document; persona audit; Tafa3ul News and strategy sheets; persona files and cards.</li>
+          <li>From Idea to Connection: event deck, participants' sketches and digital designs, and six AI-assisted 3D concept files.</li>
+          <li>Photography: official event photography. Platform screenshots: gew.dudes.studio, with participants' names hidden.</li>
+          <li>Media: Tafa3ul Hub's GEW Statistics summary. Participant posts: reshared stories and posts, with names, handles and faces blurred.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reporting period</h4><p class="muted small">5 November – 1 December 2026, from the opening of registration to the close of feedback collection.</p>
+        <h4>Limitations</h4>
+        <ul class="muted small">
+          <li>Registration and attendance figures are records, not unique individuals.</li>
+          <li>The From Idea to Connection feedback sample is small (6 of 50).</li>
+          <li>Media figures are platform-reported totals from the organizer's summary. They exclude reach, impressions and a paid/organic split.</li>
+          <li>Some agenda items describe the plan; observed changes are noted where evidence exists.</li>
+          <li>All simulation amounts are in game currency.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -532,22 +926,23 @@
   <div class="wrap">
     <div class="sf-top">
       <div class="sf-brand">
-        <img loading="lazy" decoding="async" src="assets/img/logos/tafa3ul-hub.png" alt="Tafa3ul Hub" class="sf-hub">
-        <div class="sf-pw"><span>Powered by</span><img loading="lazy" decoding="async" src="assets/img/logos/tafa3ul-group.png" alt="Tafa3ul Group" width="720" height="83"></div>
+        <div class="lockup lockup-inv" aria-label="Tafa3ul Hub, powered by Tafa3ul Group">
+          <img loading="lazy" decoding="async" class="lk-hub" src="assets/img/logos/tafa3ul-hub.png" alt="Tafa3ul Hub" width="449" height="103">
+          <span class="lk-div" aria-hidden="true"></span>
+          <span class="lk-pw">Powered by</span>
+          <img loading="lazy" decoding="async" class="lk-group" src="assets/img/logos/tafa3ul-group.png" alt="Tafa3ul Group" width="720" height="83">
+        </div>
       </div>
       <p class="sf-statement">Entrepreneurship is learned by doing. GEW 2026 in Basra gave students, graduates and professionals two places to practise it: to decide, build, present and connect.</p>
       <nav class="sf-social" aria-label="Tafa3ul Hub on social media">
-        <a href="https://www.instagram.com/tafa3ul.hub/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
-        <a href="https://www.tiktok.com/@tafa3ulhub" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on TikTok"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1c0 3.6-2.6 6-5.9 6-3.2 0-5.8-2.5-5.8-5.7 0-3.6 3.2-6.2 6.9-5.6v3.2c-1.8-.4-3.5.7-3.5 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.6-1 2.6-3V3h3.2z"/></svg></a>
-        <a href="https://www.linkedin.com/company/tafa3ulhub/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.55 4.77 5.87V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
-        <a href="https://www.facebook.com/share/1EMfYoKdbA/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.3 4.3c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a>
+        <a href="https://www.instagram.com/tafa3ul.hub/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.tiktok.com/@tafa3ulhub" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1c0 3.6-2.6 6-5.9 6-3.2 0-5.8-2.5-5.8-5.7 0-3.6 3.2-6.2 6.9-5.6v3.2c-1.8-.4-3.5.7-3.5 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.6-1 2.6-3V3h3.2z"/></svg></a>
+        <a href="https://www.linkedin.com/company/tafa3ulhub/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.55 4.77 5.87V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+        <a href="https://www.facebook.com/share/1EMfYoKdbA/" target="_blank" rel="noopener" aria-label="Tafa3ul Hub on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.3 4.3c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a>
       </nav>
     </div>
-    <div class="sf-logos" id="footLogos"></div>
-    <div class="sf-bottom">
-      <p>© 2026 Tafa3ul Hub, powered by Tafa3ul Group. GEW 2026 Basra · Executive Experience &amp; Impact Report · <span id="ver"></span></p>
-      <p class="sf-notes">About the figures: registration and attendance are organizer-confirmed records, not unique individuals. Feedback comes from the two post-program forms (21 and 6 responses). Simulation results are in-game Tafa3ul Dinar. Views are platform-reported plays, not people. Persona names are fictional, and participant quotes are anonymous and translated from Iraqi Arabic.</p>
-    </div>
+    <div class="logos sf-logos" id="footLogos"></div>
+    <p class="sf-copy">© 2026 Tafa3ul Hub, powered by Tafa3ul Group · GEW 2026 Basra · Experience &amp; Impact Report · <span id="ver"></span> · Persona names shown are fictional. Participant quotes are anonymous.</p>
   </div>
 </footer>
 
@@ -555,7 +950,7 @@
 <dialog class="lb" id="lb" aria-label="Image viewer"><button class="x" type="button" data-close aria-label="Close">×</button><img decoding="async" alt=""><p></p></dialog>
 <div class="tip" id="tip" role="tooltip"></div>
 
-<script src="assets/data/report-data.js" defer></script>
-<script src="assets/js/report.js" defer></script>
+<script src="assets/data/report-data.js?v=3.3" defer></script>
+<script src="assets/js/report.js?v=3.3" defer></script>
 </body>
 </html>
