@@ -12,9 +12,9 @@ window.REPORT = {
 
   meta: {
     title: "GEW 2026 Basra — Experience & Impact Report",
-    version: "v2.0 — final review edition",
-    reportingPeriod: "5 Nov – 1 Dec 2026 (proposed, pending confirmation)",
-    updated: "2026-12-01",
+    version: "v3.2 · Executive edition",
+    reportingPeriod: "5 Nov – 1 Dec 2026",
+    updated: "2026-12-05",
     interactive3d: true   // set false if the 3d/ folder is not deployed
   },
 
@@ -149,6 +149,17 @@ window.REPORT = {
     topContent: []   // e.g. { title:"Day 2 pitch reel", platform:"Instagram", format:"Reel", views: 12345, img:"assets/img/media/x.jpg" }
   },
 
+
+  /* ---------- Videos (Instagram reels published by Tafa3ul Hub) ----------
+     Shown as link cards; no video player is loaded. Posting dates are decoded from each reel's ID.
+     program: sim | fic | gew (placement). cover: optional image path. */
+  videos: [
+    { url: "https://www.instagram.com/reel/Df-CNZtJvFX/", program: "sim", kicker: "Instagram reel", title: "The Simulation Game, 20 November", cover: "" },
+    { url: "https://www.instagram.com/reel/DgAQq7ngRnF/", program: "sim", kicker: "Instagram reel", title: "The Simulation Game, 21 November", cover: "" },
+    { url: "https://www.instagram.com/reel/DgARWQ6PnS_/", program: "sim", kicker: "Instagram reel", title: "The Simulation Game, 21 November", cover: "assets/img/video/reel-cover-3.jpg" },
+    { url: "https://www.instagram.com/reel/DgHiZ1egKr2/", program: "gew", kicker: "Instagram reel", title: "GEW 2026 in Basra, 24 November", cover: "assets/img/video/reel-cover-2.jpg" },
+    { url: "https://www.instagram.com/reel/DgKb4zbAiuc/", program: "gew", kicker: "Instagram reel", title: "GEW 2026 in Basra, 25 November", cover: "assets/img/video/reel-cover-1.jpg" }
+  ],
   /* ---------- UGC screenshots (PENDING) ----------
      Add one entry per approved screenshot. Phase: before | during | after. */
   ugc: [

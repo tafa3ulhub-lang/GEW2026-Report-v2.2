@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* GEW report embed shim: ?embed=1 shows only the model; the report can pause rendering when the viewer is off-screen */
+(function(){var e=/[?&]embed=1/.test(location.search);if(e){document.documentElement.classList.add('embed');}
+var paused=false,q=[],raf=window.requestAnimationFrame.bind(window);
+window.requestAnimationFrame=function(cb){if(paused){q.push(cb);return 0;}return raf(cb);};
+window.addEventListener('message',function(ev){var d=ev.data;if(!d||!d.gew3d)return;if(d.gew3d==='pause'){paused=true;}else if(d.gew3d==='resume'&&paused){paused=false;var c=q;q=[];for(var i=0;i<c.length;i++)raf(c[i]);}});
+document.addEventListener('visibilitychange',function(){});})();</script>
+<style>html.embed,html.embed body{height:100%;overflow:hidden!important;margin:0!important}
+html.embed section.viewer{position:fixed!important;inset:0!important;width:auto!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;border-radius:0!important;z-index:2147483000}</style>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Team B · Borady (بوردي) · 3D Concept (revised)</title>
