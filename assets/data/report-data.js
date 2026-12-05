@@ -12,7 +12,7 @@ window.REPORT = {
 
   meta: {
     title: "GEW 2026 Basra — Experience & Impact Report",
-    version: "v3.3",
+    version: "v3.3.1",
     reportingPeriod: "5 Nov – 1 Dec 2026",
     updated: "2026-12-05",
     interactive3d: true   // set false if the 3d/ folder is not deployed
@@ -32,12 +32,12 @@ window.REPORT = {
      Leave the list empty until names are confirmed; nothing is shown in the meantime. */
   people: {
     facilitators: ["بدور صلاح","محمد عماد","محمد حلفي","حيدر عبد","منار يوسف","هدى حازم","مسلم عقيل","ايمان كريم","حسين محمد"],
-    investors: ["كرار عبد الرزاق","مصطفى علي","حسين كحيط","احمد الموسوي"],
-    investorsTotal: 5   // five investors took part; four are named
+    investors: ["أحمد علي الموسوي","حسين كحيط","كرار عبد الرزاق"],
+    investorsTotal: 3   // three investors sat on the investment panel
   },
 
   /* ---------- Simulation Game structure (organizer-confirmed) ---------- */
-  simulation: { teams: 10, facilitators: 9, investors: 5 },
+  simulation: { teams: 10, facilitators: 9, investors: 3 },
 
   /* ---------- Year-end cash (source: live hall screen, gew.dudes.studio, month 12 of 12, month closed) ----------
      "present" = team members present at that moment / team size, as shown on the screen. */

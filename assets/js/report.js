@@ -139,7 +139,7 @@ const journey = [
   ['Day 1 arrival', 'Registration, participant badge and opening screens: "you are entering the world."', 'seen'],
   ['Teams form', 'Idea owners and joiners talk, agree roles and salaries, and register their company.', 'seen'],
   ['Build the business', 'Business model, location and costs, plus a structure-building activity with no scoring.', 'seen'],
-  ['Pitch to investors', 'Day 2: every team pitches to the five-member investment committee against a countdown timer.', 'seen'],
+  ['Pitch to investors', 'Day 2: every team pitches to the three-member investment committee against a countdown timer.', 'seen'],
   ['Run the year', 'Twelve simulated months of Tafa3ul News, strategy and role decisions on the dashboard.', 'seen'],
   ['Results and awards', 'Final business reports and seven season awards, revealed one by one.', 'seen'],
   ['Evaluation', 'A post-event feedback form, answered by 21 participants.', 'seen']
@@ -186,7 +186,7 @@ const AICON = {
   6: '<path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/>',
   7: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'
 };
-const AID = { 'ذكرى': 'thikra.jpg', 'AqarClick': 'iqarclick.jpg', 'مكانك': 'makanak.jpg' };
+const AID = { 'ذكرى': 'thikra.jpg' };
 const emblem = (n, big) => `<div class="trophy${big ? '' : ' sm'}" aria-hidden="true"><svg width="${big ? 34 : 22}" height="${big ? 34 : 22}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${AICON[n] || AICON[1]}</svg></div>`;
 const ident = p => AID[p.winner] ? `<img class="aw-id zoomable" loading="lazy" decoding="async" src="assets/img/identity/${AID[p.winner]}" alt="${esc((p.latin || p.winner) + ' project identity, as shared by the team')}">` : '';
 if (aw && A.prizes) {
@@ -195,7 +195,7 @@ if (aw && A.prizes) {
     <article class="award first">${emblem(1, true)}
       <div><span class="an">Award ${p.n} · <span lang="ar">${esc(p.ar)}</span></span><h4>${esc(p.title)}</h4><div class="win" lang="ar">${name(p)}</div><p>${esc(p.def)}</p></div>
       <div class="aw-side"><span class="an">${esc(p.metric)}</span><div class="val" style="font-size:clamp(26px,3vw,40px)">${esc(p.value)}</div>${ident(p)}</div></article>` : `
-    <article class="award"><div class="aw-top">${emblem(p.n)}${ident(p)}</div><span class="an">Award ${p.n} · <span lang="ar">${esc(p.ar)}</span></span><h4>${esc(p.title)}</h4><div class="win">${name(p)}</div><div><span class="an">${esc(p.metric)}: </span><span class="val">${esc(p.value)}</span></div><p>${esc(p.def)}</p></article>`).join('');
+    <article class="award"><div class="aw-top">${emblem(p.n)}</div><span class="an">Award ${p.n} · <span lang="ar">${esc(p.ar)}</span></span><h4>${esc(p.title)}</h4><div class="win">${name(p)}</div><div><span class="an">${esc(p.metric)}: </span><span class="val">${esc(p.value)}</span></div><p>${esc(p.def)}</p></article>`).join('');
 }
 const rk = $('#ranking');
 if (rk && A.ranking) {
@@ -466,7 +466,7 @@ const evid = [
 if ($('#evidence')) $('#evidence tbody').innerHTML = evid.map(r => `<tr>${r.map((c, i) => `<td${i > 1 && i < 5 ? ' class="c"' : ''}>${i < 2 ? esc(c) : c}</td>`).join('')}</tr>`).join('');
 
 const INV=(R.people&&R.people.investors)||[];const INVT=(R.people&&R.people.investorsTotal)||INV.length;
-if(INV.length){const ul=$('#investorNames');ul.innerHTML=INV.map(n=>`<li>${esc(n)}</li>`).join('')+(INVT>INV.length?`<li class="small" dir="ltr" style="text-align:left;font-family:var(--font)">Plus ${INVT-INV.length===1?'one further member':(INVT-INV.length)+' further members'}</li>`:'');ul.hidden=false;$('#creditInvestors').innerHTML=`<h4>Investment committee</h4><ul class="muted ar" lang="ar" style="padding-inline-start:0;list-style:none">${INV.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;}
+if(INV.length){const li=INV.map(n=>`<li>${esc(n)}</li>`).join('');['#investorNames','#investorNames2'].forEach(sel=>{const ul=$(sel);if(ul){ul.innerHTML=li;ul.hidden=false;}});$('#creditInvestors').innerHTML=`<h4>Investment committee</h4><ul class="muted ar" lang="ar" style="padding-inline-start:0;list-style:none">${li}</ul>`;}
 $('#ver').textContent = (R.meta && R.meta.version) || '';
 
 /* ---------- Reveal on scroll ---------- */
