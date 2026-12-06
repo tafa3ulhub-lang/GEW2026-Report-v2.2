@@ -731,3 +731,6 @@ html{scroll-padding-top:110px}
 .names li{font-family:var(--font-ar);font-size:15px;font-weight:500;line-height:1.45;padding:9px 14px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid var(--sim-line);color:var(--sim-ink)}
 .panel-row .names{margin:12px 0 18px}
 @media(max-width:560px){.names{grid-template-columns:repeat(2,minmax(0,1fr))}.names li{font-size:14px;padding:8px 12px}}
+
+/* v3.3.3 */
+.sim-intro p{max-width:72ch}
